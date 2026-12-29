@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Same samples, different area</title>
+<style>
+:root{--bg:#faf9f3;--ink:#142f37;--soft:#52666a;--line:#d3dbd8;--a:#08686c;--b:#a23d15}
+@media(prefers-color-scheme:dark){:root{--bg:#11191b;--ink:#e4ebea;--soft:#a2b1b1;--line:#334144;--a:#6cc5c5;--b:#f09a72}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1000px;padding:16px 12px 40px;overflow-wrap:break-word}
+h1{font:normal 2rem/1.2 Georgia,serif;margin:.3em 0}h2{font-size:1.05rem;line-height:1.3;margin:1em 0 .1em}p{max-width:72ch}.soft{color:var(--soft);font-size:.92rem}
+form{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;padding:12px 0;border-block:1px solid var(--line)}label{font-size:.92rem;display:block;flex:1 1 220px;min-width:0}
+select,button{display:block;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}select{width:100%}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+#label{font-size:1.45rem;line-height:1.3;font-weight:700;margin:.6em 0 .2em;color:var(--b);font-variant-numeric:tabular-nums}
+#why{margin:.2em 0}svg{display:block;width:100%;height:auto}svg text{fill:var(--soft);font-size:13px}a{color:var(--a)}
+</style></head><body>
+<h1>Same samples, different area</h1>
+<p>Two surfaces with the same 250 nm RMS height, a slow wave and a fast one, scanned along a line. Both are simulated.</p>
+<form id="form">
+<label for="scan">Scans<select id="scan"><option value="0">One scan, every 1 μm</option><option value="1">Add a scan every 0.5 μm</option><option value="2">Add a 1 μm scan shifted 0.25 μm</option></select></label>
+<label for="how">Each sample is<select id="how"><option value="0">A point</option><option value="1">An average over one pitch</option><option value="2">Blurred, known 160 nm</option></select></label>
+<label for="assume">Sampling assumption<select id="assume"><option value="0">None</option><option value="1">Nothing above 0.25 cycles/μm</option><option value="2">Nothing above 0.875 cycles/μm</option></select></label>
+<label for="truth">Surface scanned<select id="truth"><option value="0">Slow wave</option><option value="1">Fast wave</option></select></label>
+<button type="reset">Reset</button><button type="button" id="save">Save values</button>
+</form>
+<div id="label" role="status"></div>
+<p id="why" aria-live="polite"></p>
+<h2>Both sets of samples, one on the other</h2><div id="p0"></div>
+<h2 style="color:var(--a)">Slow wave, 0.125 cycles/μm</h2><div id="p1"></div>
+<h2 style="color:var(--b)">Fast wave, 1.125 cycles/μm</h2><div id="p2"></div>
+<p class="soft">Rings mark the slow wave's samples, dots the fast wave's. Squares mark the second scan. All three plots share both axes. No noise is added. The area is the geometric area of the height graph over its footprint. It does not say how much of the surface a liquid or an electrode reaches. <a href="../README.md">About this experiment</a> · <a href="results.json">All results</a></p>
+<script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),COL=['var(--a)','var(--b)'],AMP=D.rms_nm*Math.SQRT2/1000;
+const t=v=>v.toFixed(3);
+let state;
+function current(){return D.states[3*+$('scan').value+ +$('how').value]}
+function words(q,k,w){
+ const same=q.max_difference_um<=1e-12,[s,f]=D.true,d=q.surfaces[w][k],lim=D.assumed_cycles_per_um[k];
+ let head,why=same?'The two surfaces give the same samples.':`The samples of these two differ by up to ${(q.max_difference_um*1000).toFixed(0)} nm.`;
+ if(k===0){
+  if(same)head=`Area ambiguous: ${t(s)} or ${t(f)} × footprint`;
+  else if(q.partner&&w===0)head=`Area ambiguous: ${t(D.true[w])} or ${t(q.partner.ratio)} × footprint`;
+  else head='Area ambiguous without a sampling assumption';
+  why+=' Unresolved without a sampling assumption.';
+  if(!same&&q.partner&&w===0)why+=` A wave of ${q.partner.frequency} cycles/μm gives the chosen scans exactly the slow wave's samples.`;
+  if(q.copy&&q.scan===D.states[0].scan)why+=` A fast wave of ${q.copy.rms_nm.toFixed(0)} nm RMS, area ${t(q.copy.ratio)}, would copy the slow wave's samples.`;
+ }else if(d.status==='resolved'){
+  const off=Math.abs(d.ratio/D.true[w]-1);
+  head=`${t(d.ratio)} × footprint, if nothing is above ${lim} cycles/μm`;
+  why+=off>.02?` Wrong: the scanned surface has ${t(D.true[w])}. It breaks the assumption and the samples cannot show it.`:` This matches the scanned surface, ${t(D.true[w])}. The assumption did that, not the samples alone.`;
+ }else{
+  head='Area ambiguous: unresolved';
+  why+=d.reason==='aliases within the band'?` These scans are too coarse to separate every wave up to ${lim} cycles/μm.`:` The samples contradict the assumption that nothing is above ${lim} cycles/μm.`;
+ }
+ return[head,why]}
+function plot(el,q,waves,lines){
+ const W=Math.max(270,el.clientWidth),H=180,L=42,R=8,X=x=>L+x/16*(W-L-R),Y=z=>84-z*150;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${waves.length>1?'Samples of both waves':'One wave and its samples'}, height in nanometres against position in micrometres">`;
+ for(const v of[-.4,0,.4])s+=`<path d="M${L} ${Y(v)}H${W-R}" stroke="var(--line)"/><text x="${L-5}" y="${Y(v)+4}" text-anchor="end">${v<0?'−':''}${Math.abs(v*1000)}</text>`;
+ for(const v of[0,4,8,12,16])s+=`<text x="${X(v)}" y="160" text-anchor="${v===16?'end':'middle'}">${v}</text>`;
+ s+=`<text x="0" y="11">height (nm)</text><text x="${W-R}" y="176" text-anchor="end">position (μm)</text>`;
+ for(const w of waves){
+  if(lines){let d='';for(let j=0;j<=1600;j++){const x=j/100;d+=(j?'L':'M')+X(x).toFixed(1)+' '+Y(AMP*Math.sin(2*Math.PI*D.frequencies[w]*x+D.phase_rad)).toFixed(1)}
+   s+=`<path d="${d}" fill="none" stroke="${COL[w]}" stroke-width="1.6"/>`}
+  q.samples[w].forEach((scan,i)=>{const r=w?(i?2:3):(i?4:5.5);for(const[x,z]of scan){const px=X(x).toFixed(1),py=Y(z).toFixed(1);
+   const paint=w?`fill="${COL[w]}"`:`fill="none" stroke="${COL[w]}" stroke-width="2"`;
+   s+=i?`<rect x="${(px-r).toFixed(1)}" y="${(py-r).toFixed(1)}" width="${2*r}" height="${2*r}" ${paint}/>`:`<circle cx="${px}" cy="${py}" r="${r}" ${paint}/>`}})
+ }
+ el.innerHTML=s+'</svg>'}
+function update(){
+ const q=current(),k=+$('assume').value,w=+$('truth').value,[head,why]=words(q,k,w),d=q.surfaces[w][k];
+ $('label').textContent=head;$('why').textContent=why;
+ plot($('p0'),q,[0,1],false);plot($('p1'),q,[0],true);plot($('p2'),q,[1],true);
+ state={source:'simulated',scan:q.scan,sample:q.acquisition,assumed_highest_frequency_cycles_per_um:D.assumed_cycles_per_um[k],surface_frequency_cycles_per_um:D.frequencies[w],rms_height_nm:D.rms_nm,
+  label:head,status:k===0?'unresolved':d.status,reason:k===0?'no sampling assumption':d.reason,reported_area_ratio:k===0?null:d.ratio,scanned_surface_area_ratio:D.true[w],pair_area_ratios:D.true,
+  largest_sample_difference_um:q.max_difference_um,samples_um:{columns:['position_um','height_um'],scans:q.samples[w]}}}
+const reset=()=>{for(const i of['scan','how','assume','truth'])$(i).value=0;update()};
+$('form').addEventListener('input',update);$('form').addEventListener('submit',e=>e.preventDefault());$('form').addEventListener('reset',()=>setTimeout(reset));
+$('save').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(state,null,1)+'\n'],{type:'application/json'})),e=document.createElement('a');e.href=u;e.download='pair.json';e.click();setTimeout(()=>URL.revokeObjectURL(u),1e3)};
+let wide=0;new ResizeObserver(()=>{if(innerWidth!==wide){wide=innerWidth;update()}}).observe(document.body);reset();
+</script></body></html>

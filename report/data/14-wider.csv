@@ -1,0 +1,9 @@
+condition,scans,limit_waves,simulations,resolved,worst_error_pct,when
+C7,as set,6,64,64,12.771473284547453,planned
+C5,as set,15,64,64,0.013570543071073082,exploratory
+C5,plus shifted,15,64,64,0.01203049128912781,exploratory
+C5,plus quarter pitch,15,64,64,0.005644955618810954,exploratory
+C7,as set,14,64,0,,exploratory
+C7,plus half pitch,14,64,64,0.029282147964049265,exploratory
+C7,plus shifted,14,64,0,,exploratory
+C7,plus quarter pitch,14,64,64,0.012162025050421743,exploratory

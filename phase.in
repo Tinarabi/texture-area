@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Where does the scan start?</title>
+<style>
+:root{--bg:#faf9f3;--ink:#142f37;--soft:#52666a;--line:#d3dbd8;--true:#a9bab8;--a:#08686c;--b:#a23d15}
+@media(prefers-color-scheme:dark){:root{--bg:#11191b;--ink:#e4ebea;--soft:#a2b1b1;--line:#334144;--true:#5a6e70;--a:#6cc5c5;--b:#f09a72}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1080px;padding:20px 16px 40px}
+h1{font:normal 2.1rem/1.2 Georgia,serif;margin:.3em 0}h2{font-size:1.1rem;margin:1.4em 0 .2em}p{max-width:72ch}.soft{color:var(--soft);font-size:.92rem}
+form{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;padding:12px 0;border-block:1px solid var(--line)}label{font-size:.92rem}.wide{flex:1 1 210px}
+select,button{display:block;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}
+input[type=range]{width:100%;display:block;accent-color:var(--a);margin:.5em 0}input[type=checkbox]{accent-color:var(--a);width:1.1em;height:1.1em;vertical-align:-.15em}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}output{font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}svg{display:block;width:100%;height:auto}svg text{fill:var(--soft);font-size:13px}
+#pair svg{margin-top:6px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td{padding:.22em 0;border-bottom:1px solid var(--line);font-size:.95rem}td+td{text-align:right}
+.big{line-height:1.3;font-size:1.6rem;font-variant-numeric:tabular-nums}a{color:var(--a)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<h1>Where does the scan start?</h1>
+<p>Two surfaces have the same 250 nm RMS height. They stay fixed. Only the grid of sample points moves, and with it the area you would report.</p>
+<form id="form">
+<label class="wide" for="pitch">Pitch <output id="po"></output><input id="pitch" type="range" min="0" max="17" step="1"></label>
+<label class="wide" for="start">First sample at <output id="so"></output><input id="start" type="range" min="0" max="2000" step="25"></label>
+<label>Treatment<select id="how"><option value="0">Point samples</option><option value="1">Average over one pitch, then sample</option><option value="2">Blur by half a pitch, then sample</option><option value="3">Sample, then interpolate</option></select></label>
+<label><input id="match" type="checkbox"> Rescale scan to 250 nm RMS</label>
+<button type="reset">Reset</button><button type="button" id="save">Save values</button>
+</form>
+<p id="say" aria-live="polite"></p>
+<div class="two" id="pair"></div>
+<div class="two"><section><h2>Same pitch, every starting point</h2><div id="phase"></div></section><section><h2>18 pitches, all starting points</h2><div id="range"></div></section></div>
+<p class="soft">All surfaces are simulated. The surface, the scan and the left plot are computed in this page. The right plot holds precomputed values for 720 starting points and ignores the rescaling. Every start along the wave counts as equally likely. The page opens on the worst case for a sine, exactly two samples per period. With a 2.1 μm period the range at 1 μm pitch falls from 0.225 to 0.064. A wave with corners keeps scattering at finer pitches. Area here means the area of the triangles between samples. It does not say how much of the surface a liquid could reach. <a href="../README.md">About this experiment</a> · <a href="../DESIGN.md">Protocol</a> · <a href="../index.html">First view</a></p>
+<script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),SIDE=16000,RMS=250,AMP=RMS*Math.SQRT2,TAU=2*Math.PI,CYC=[2,8],COL=['var(--a)','var(--b)'],NAME=['8 μm wave','2 μm wave'],ORIGINS=720;
+const height=(w,x,phi)=>AMP*Math.sin(TAU*CYC[w]*x/SIDE+phi);
+/* heights in nm at n+1 nodes, the last repeats the first */
+function scan(w,n,phi,how){const c=CYC[w],x=c/n,g=how===1?Math.sin(Math.PI*x)/(Math.PI*x):how===2?Math.exp(-.5*(Math.PI*x)**2):1;let m=n,f=j=>g*AMP*Math.sin(TAU*(c*j%n)/n+phi);
+ if(how===3){m=16*n;let k=c%n;if(2*k>n)k-=n;f=2*k===n?j=>AMP*Math.sin(phi)*Math.cos(Math.PI*j/16):j=>AMP*Math.sin(TAU*k*j/m+phi)}
+ const z=Array.from({length:m},(_,j)=>f(j));z.push(z[0]);return z}
+function rms(z){const n=z.length-1;let m=0,s=0;for(let i=0;i<n;i++)m+=z[i]/n;for(let i=0;i<n;i++)s+=(z[i]-m)**2/n;return Math.sqrt(s)}
+function ratio(z){const n=z.length-1,p=SIDE/n;let s=0;for(let i=0;i<n;i++)s+=Math.hypot(1,(z[i+1]-z[i])/p);return s/n}
+function treat(w,n,phi,how,match){let z=scan(w,n,phi,how);const r=rms(z);if(match){if(r<RMS*1e-6)return{z:null,rms:0,ratio:null};z=z.map(v=>v*RMS/r)}return{z,rms:r<1e-9?0:r,ratio:ratio(z)}}
+const f=(v,d)=>v===null?'undefined':(v<0&&+v.toFixed(d)!==0?'−':'')+Math.abs(v).toFixed(d);
+const open=(w,h,l)=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${l}">`;
+let state;
+$('pair').innerHTML=NAME.map((t,w)=>`<section><h2 style="color:${COL[w]}">${t}</h2><div class="big" id="big${w}"></div><div id="iso${w}"></div><div id="prof${w}"></div><table id="tab${w}"></table></section>`).join('');
+function update(){
+ const i=+$('pitch').value,n=D.cells[i],p=SIDE/n,x0=+$('start').value,how=+$('how').value,match=$('match').checked,nm=+p.toFixed(1);
+ $('po').textContent=nm+' nm';$('so').textContent=x0+' nm';$('pitch').setAttribute('aria-valuetext',nm+' nanometres');$('start').setAttribute('aria-valuetext',x0+' nanometres');
+ const now=[0,1].map(w=>{const phi=TAU*CYC[w]*x0/SIDE,q=treat(w,n,phi,how,match),all=Array.from({length:ORIGINS},(_,j)=>treat(w,n,TAU*j/ORIGINS,how,match).ratio),ok=all.filter(v=>v!==null);
+  return{...q,phi,all,least:ok.length?Math.min(...ok):null,most:ok.length?Math.max(...ok):null,mean:ok.length?ok.reduce((a,b)=>a+b)/ok.length:null,lost:ORIGINS-ok.length,missed:q.ratio===null?null:256*(D.true[w]-q.ratio)}});
+ state={source:'simulated',pitch_nm:p,first_sample_nm:x0,treatment:D.treatments[how],rescaled_to_250_nm_rms:match,waves:now.map((q,w)=>({wavelength_um:16/CYC[w],samples_per_period:n/CYC[w],true_ratio:D.true[w],scanned_ratio:q.ratio,missed_area_um2:q.missed,sampled_rms_nm:q.rms,over_all_starts:{least:q.least,mean:q.mean,most:q.most,undefined:q.lost,of:ORIGINS}}))};
+ const[a,b]=now;
+ $('say').textContent=a.ratio===null||b.ratio===null?'A flat scan has no height to rescale, so its area ratio is undefined.':b.ratio<a.ratio-1e-9?'The order is reversed. The 2 μm wave has more area, but this scan gives it less than the 8 μm wave.':`This scan misses ${f(b.missed,1)} μm² of the 2 μm wave and ${f(a.missed,1)} μm² of the 8 μm wave, on a footprint of 256 μm².`;
+ now.forEach((q,w)=>{$('big'+w).textContent=q.ratio===null?'undefined':f(q.ratio,4)+' × footprint';iso(w,x0);profile(w,q,n,x0,how);
+  const line=(t,v)=>`<tr><td>${t}</td><td>${v}</td></tr>`;
+  $('tab'+w).innerHTML=line('True area / footprint',f(D.true[w],4))+line(q.missed!==null&&q.missed<0?'Area added (μm²)':'Area missed (μm²)',q.missed===null?'undefined':f(Math.abs(q.missed),2))+line('Samples per period',+(n/CYC[w]).toFixed(2))+line('RMS of the surface (nm)','250.0')+line('RMS of the scan'+(match?' before rescaling':'')+' (nm)',f(q.rms,1))+line('Range over all starts',q.least===null?'undefined':f(q.least,4)+' to '+f(q.most,4))});
+ phases(now,x0);ranges(i,how)}
+/* the surface does not move, only the scan lines on it */
+function iso(w,x0){const W=Math.max(270,$('iso'+w).clientWidth),h=182,sx=W*.72,X=(x,y)=>6+x*sx+y*(W-12-sx),Y=(y,z)=>h-46-y*105-z*.035;let s=open(W,h,NAME[w]+', surface drawn as sections');
+ for(let k=0;k<=16;k++){const y=1-k/16;let d='M';for(let j=0;j<=160;j++)d+=(j?'L':'')+X(j/160,y).toFixed(1)+' '+Y(y,height(w,j*100,0)).toFixed(1);s+=`<path d="${d}" fill="none" stroke="${COL[w]}" stroke-width="1.2" opacity="${.35+.6*k/16}"/>`}
+ $('iso'+w).innerHTML=s+`<text x="6" y="${h-3}">true surface, 16 × 16 μm, height enlarged</text></svg>`}
+function profile(w,q,n,x0,how){const W=Math.max(270,$('prof'+w).clientWidth),h=190,L=44,R=8,X=x=>L+x/8000*(W-L-R),Y=z=>88-z*.14,m=q.z?q.z.length-1:n,p=SIDE/n,step=SIDE/m;let s=open(W,h,'First 8 micrometres of the profile with sample points');
+ for(const v of[-400,0,400])s+=`<path d="M${L} ${Y(v)}H${W-R}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v<0?'−'+-v:v}</text>`;
+ for(const v of[0,2,4,6,8])s+=`<text x="${X(v*1000)}" y="164" text-anchor="middle">${v}</text>`;
+ s+=`<text x="0" y="12">height (nm)</text><text x="${W-R}" y="184" text-anchor="end">position on the surface (μm)</text>`;
+ s+='<path fill="none" stroke="var(--true)" stroke-width="6" d="M'+Array.from({length:321},(_,j)=>X(j*25).toFixed(1)+' '+Y(height(w,j*25,0)).toFixed(1)).join('L')+'"/>';
+ if(q.z){const at=[],dot=[];for(let j=-Math.ceil(x0/step)-1;x0+j*step<=8000+step;j++){const x=x0+j*step,z=q.z[((j%m)+m)%m];at.push([x,z]);if(how!==3||j%16===0)if(x>=-1e-9&&x<=8000+1e-9)dot.push([x,z])}
+  s+=`<clipPath id="c${w}"><rect x="${L}" y="16" width="${W-L-R}" height="140"/></clipPath><path clip-path="url(#c${w})" fill="none" stroke="${COL[w]}" stroke-width="2" d="M${at.map(v=>X(v[0]).toFixed(1)+' '+Y(v[1]).toFixed(1)).join('L')}"/>`;
+  const r=p<130?1.6:p<300?3:4.5;for(const v of dot)s+=`<circle cx="${X(v[0]).toFixed(1)}" cy="${Y(v[1]).toFixed(1)}" r="${r}" fill="${COL[w]}"/>`}
+ s+=`<path d="M${X(x0)} 18V152" stroke="var(--ink)" stroke-dasharray="3 3"/>`;$('prof'+w).innerHTML=s+'</svg>'}
+const yax=(W,Y,L,R)=>[1,1.1,1.2,1.3].map(v=>`<path d="M${L} ${Y(v)}H${W-R}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`).join('')+`<text x="0" y="12">area / footprint</text>`;
+function phases(now,x0){const W=Math.max(270,$('phase').clientWidth),h=260,L=36,R=10,X=x=>L+x/2000*(W-L-R),Y=v=>212-(v-1)/.36*186;let s=open(W,h,'Area ratio against starting point for the chosen pitch')+yax(W,Y,L,R);
+ for(const v of[0,500,1000,1500,2000])s+=`<text x="${X(v)}" y="232" text-anchor="${v===2000?'end':'middle'}">${v}</text>`;s+=`<text x="${W-R}" y="254" text-anchor="end">first sample at (nm)</text>`;
+ now.forEach((q,w)=>{s+=`<path d="M${L} ${Y(D.true[w])}H${W-R}" stroke="${COL[w]}" stroke-dasharray="6 5"/>`;const e=w?ORIGINS:ORIGINS/4;let d='',up=1;for(let j=0;j<=e;j++){const v=q.all[j%ORIGINS];if(v===null){up=1;continue}d+=(up?'M':'L')+X(j/e*2000).toFixed(1)+' '+Y(v).toFixed(1);up=0}
+  s+=`<path d="${d}" fill="none" stroke="${COL[w]}" stroke-width="2.5"/>`;if(q.ratio!==null)s+=w?`<rect x="${X(x0)-6}" y="${Y(q.ratio)-6}" width="12" height="12" fill="${COL[w]}"/>`:`<circle cx="${X(x0)}" cy="${Y(q.ratio)}" r="6.5" fill="${COL[w]}"/>`});
+ $('phase').innerHTML=s+'</svg><p class="soft">Dashed lines are the true ratios. Circle 8 μm, square 2 μm.</p>'}
+function ranges(i,how){const W=Math.max(270,$('range').clientWidth),h=260,L=36,R=14,X=n=>W-R-Math.log(n/8)/Math.log(64)*(W-L-R-8),Y=v=>212-(v-1)/.36*186;let s=open(W,h,'Least to greatest area ratio over all starting points, for every pitch')+yax(W,Y,L,R);
+ for(const n of[512,128,32,8])s+=`<text x="${X(n)}" y="232" text-anchor="${n===8?'end':'middle'}">${SIDE/n}</text>`;s+=`<text x="${W-R}" y="254" text-anchor="end">pitch (nm)</text><path d="M${X(D.cells[i])} 20V214" stroke="var(--ink)" stroke-dasharray="3 3"/>`;
+ [0,1].forEach(w=>{s+=`<path d="M${L} ${Y(D.true[w])}H${W-R}" stroke="${COL[w]}" stroke-dasharray="6 5"/>`;D.rows[w][how].forEach((r,k)=>{const x=X(D.cells[k])+(w?3:-3);s+=`<path d="M${x} ${Y(r[0])}V${Y(r[2])}" stroke="${COL[w]}" stroke-width="5" stroke-linecap="round" opacity=".5"/>`+(w?`<rect x="${x-3}" y="${Y(r[1])-3}" width="6" height="6" fill="${COL[w]}"/>`:`<circle cx="${x}" cy="${Y(r[1])}" r="3.5" fill="${COL[w]}"/>`)})});
+ $('range').innerHTML=s+'</svg><p class="soft">Bars run from the least to the greatest value. Markers are means.</p>'}
+const reset=()=>{$('pitch').value=4;$('start').value=0;$('how').value=0;$('match').checked=false;update()};
+$('form').addEventListener('input',update);$('form').addEventListener('submit',e=>e.preventDefault());$('form').addEventListener('reset',()=>setTimeout(reset));
+$('save').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(state,null,1)+'\n'],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='scan.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3)};
+let wide=0;new ResizeObserver(()=>{if(innerWidth!==wide){wide=innerWidth;update()}}).observe(document.body);reset();
+</script></body></html>

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "project": "P082",
+  "revision": "development",
+  "scenario_id": "sine8",
+  "input_class": "simulated",
+  "provenance": "texture.wave(512,8)",
+  "seed": null,
+  "units": {
+    "footprint_m2": "m2",
+    "rms_height_m": "m",
+    "pitch_m": "m",
+    "geometric_area_ratio": "1"
+  },
+  "parameters": {
+    "wavelength_m": 2e-06
+  },
+  "filter": "point samples, no prefilter",
+  "sha256": {
+    "surface.json": "148f4b34b0a01b1e30f9d81738bc1219a9e801ff8e092ea5c18a10254da6550a"
+  }
+}

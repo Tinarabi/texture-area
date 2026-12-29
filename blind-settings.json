@@ -1,0 +1,275 @@
+{
+ "study": "P082",
+ "footprint_um": 16,
+ "surface_formula": "Periodic surface on the 16 um footprint. M = alias.modes(K); a = default_rng(seed).standard_normal(2*len(M)); multiply the cosine entry a[j] and sine entry a[len(M)+j] by W(|M[j]|); coefficients = [0, a*s/sqrt(sum(a^2)/2)] with s the RMS height in um. Amplitude ordering is that of alias.design.",
+ "truth": "geometric area over footprint of the complete continuous surface, on a 512 grid or finer, as alias.truth",
+ "rule": "alias.Model decision rule and constants unchanged",
+ "conditions": [
+  {
+   "id": "C1",
+   "role": "easy control: low band, generous assumption, little noise",
+   "surface_modes_K": 5,
+   "assumed_modes": 6,
+   "weight_formula": "W(m)=1.",
+   "rms_nm": 230,
+   "acquisition": "point",
+   "scans": [
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.0
+    }
+   ],
+   "noise_sd_nm": 2.5,
+   "noise_formula": "Independent N(0,noise_sd^2) per sample.",
+   "added_component": null,
+   "parameters": {}
+  },
+  {
+   "id": "C2",
+   "role": "power-law spectrum within the limit, two shifted scans",
+   "surface_modes_K": 8,
+   "assumed_modes": 8,
+   "weight_formula": "W(m)=m^(-beta).",
+   "rms_nm": 270,
+   "acquisition": "pixel",
+   "scans": [
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.0
+    },
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.375
+    }
+   ],
+   "noise_sd_nm": 7.5,
+   "noise_formula": "Independent N(0,noise_sd^2) per sample.",
+   "added_component": null,
+   "parameters": {
+    "beta": 1.15
+   }
+  },
+  {
+   "id": "C3",
+   "role": "borderline: band close to what two unequal grids separate",
+   "surface_modes_K": 12,
+   "assumed_modes": 12,
+   "weight_formula": "W(m)=1.",
+   "rms_nm": 190,
+   "acquisition": "point",
+   "scans": [
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.0
+    },
+    {
+     "pitch_um": 0.6956521739130435,
+     "samples_per_side": 23,
+     "origin_um": 0.13
+    }
+   ],
+   "noise_sd_nm": 11.0,
+   "noise_formula": "Independent N(0,noise_sd^2) per sample.",
+   "added_component": null,
+   "parameters": {}
+  },
+  {
+   "id": "C4",
+   "role": "borderline: heavy noise at a moderate band",
+   "surface_modes_K": 10,
+   "assumed_modes": 11,
+   "weight_formula": "W(m)=exp(-((m-m0)^2)/(2*width^2)).",
+   "rms_nm": 290,
+   "acquisition": "pixel",
+   "scans": [
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.0
+    },
+    {
+     "pitch_um": 0.5,
+     "samples_per_side": 32,
+     "origin_um": 0.0
+    }
+   ],
+   "noise_sd_nm": 37.0,
+   "noise_formula": "Independent N(0,noise_sd^2) per sample.",
+   "added_component": null,
+   "parameters": {
+    "m0": 6.5,
+    "width": 2.2
+   }
+  },
+  {
+   "id": "C5",
+   "role": "may fail: no hard upper frequency in the surface",
+   "surface_modes_K": 15,
+   "assumed_modes": 8,
+   "weight_formula": "W(m)=m^(-beta).",
+   "rms_nm": 260,
+   "acquisition": "point",
+   "scans": [
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.0
+    },
+    {
+     "pitch_um": 0.5,
+     "samples_per_side": 32,
+     "origin_um": 0.0
+    }
+   ],
+   "noise_sd_nm": 3.5,
+   "noise_formula": "Independent N(0,noise_sd^2) per sample.",
+   "added_component": null,
+   "parameters": {
+    "beta": 2.3
+   }
+  },
+  {
+   "id": "C6",
+   "role": "may fail: noise correlated along scan lines, told only its total SD",
+   "surface_modes_K": 7,
+   "assumed_modes": 9,
+   "weight_formula": "W(m)=1.",
+   "rms_nm": 240,
+   "acquisition": "point",
+   "scans": [
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.0
+    },
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.31
+    }
+   ],
+   "noise_sd_nm": 14.0,
+   "noise_formula": "Per scan, sample (row r, column q) in alias.nodes order (row index is the second coordinate): noise = sqrt(1-f)*noise_sd*e[r,q] + sqrt(f)*noise_sd*g[r], e and g independent N(0,1); the test is given noise_sd.",
+   "added_component": null,
+   "parameters": {
+    "f": 0.65
+   }
+  },
+  {
+   "id": "C7",
+   "role": "reversal: one ripple above the assumed limit that folds into it on the coarse grid",
+   "surface_modes_K": 4,
+   "assumed_modes": 6,
+   "weight_formula": "W(m)=1.",
+   "rms_nm": 210,
+   "acquisition": "point",
+   "scans": [
+    {
+     "pitch_um": 1.0,
+     "samples_per_side": 16,
+     "origin_um": 0.0
+    }
+   ],
+   "noise_sd_nm": 1.7,
+   "noise_formula": "Independent N(0,noise_sd^2) per sample.",
+   "added_component": {
+    "formula": "h += sqrt(2)*ripple_rms*sin(2*pi*(kx*x+ky*y)/16 + theta), x,y in um, theta = uniform(0,2*pi) from default_rng([seed,1]); included in the true area; pass it through the acquisition kernel as the other modes.",
+    "kx": 13,
+    "ky": 3,
+    "ripple_rms_nm": 120
+   },
+   "parameters": {}
+  }
+ ],
+ "seeds": [
+  307178,
+  317035,
+  336710,
+  351703,
+  366545,
+  382942,
+  427758,
+  447277,
+  456234,
+  473562,
+  484843,
+  487054,
+  487491,
+  516301,
+  528300,
+  530779,
+  540970,
+  543965,
+  550654,
+  556038,
+  573022,
+  588660,
+  593759,
+  594683,
+  620797,
+  631503,
+  632059,
+  650405,
+  656893,
+  670940,
+  679003,
+  683992,
+  712996,
+  713564,
+  723106,
+  723691,
+  734319,
+  743772,
+  756148,
+  764943,
+  769039,
+  775866,
+  785195,
+  798327,
+  812632,
+  835654,
+  841516,
+  843320,
+  844423,
+  847928,
+  860851,
+  866147,
+  876572,
+  892950,
+  900150,
+  922531,
+  923090,
+  938041,
+  947902,
+  955936,
+  956533,
+  984680,
+  992930,
+  996543
+ ],
+ "independent_surface": {
+  "available": false,
+  "note": "No independently characterized physical surface is in the repository material seen. The Phase 4 test is served by the blinded synthetic textures only; the experimental bridge stays missing."
+ },
+ "units": {
+  "footprint_um": "um",
+  "rms_nm": "nm",
+  "pitch_um": "um",
+  "origin_um": "um, applied to both x and y",
+  "noise_sd_nm": "nm",
+  "ripple_rms_nm": "nm",
+  "surface_modes_K": "cycles per footprint",
+  "assumed_modes": "cycles per footprint",
+  "kx": "cycles per footprint",
+  "ky": "cycles per footprint",
+  "beta": "dimensionless",
+  "m0": "cycles per footprint",
+  "width": "cycles per footprint",
+  "f": "variance share"
+ },
+ "reasons": "Blinded synthetic textures varying band limit, spectral shape, sampling grid, acquisition and noise: an easy control, two borderline separability and noise cases, and three cases where the assumption or the noise model is wrong."
+}

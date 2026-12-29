@@ -1,0 +1,80 @@
+{
+ "source": "simulated",
+ "status": "exploratory",
+ "rows": [
+  {
+   "condition": "C5",
+   "rung": "as set",
+   "assumed_modes": 15,
+   "simulations": 64,
+   "resolved": 64,
+   "within_budget": 64,
+   "worst_error": 0.00013570543071073082,
+   "refused": {}
+  },
+  {
+   "condition": "C5",
+   "rung": "plus shifted",
+   "assumed_modes": 15,
+   "simulations": 64,
+   "resolved": 64,
+   "within_budget": 64,
+   "worst_error": 0.00012030491289127809,
+   "refused": {}
+  },
+  {
+   "condition": "C5",
+   "rung": "plus quarter pitch",
+   "assumed_modes": 15,
+   "simulations": 64,
+   "resolved": 64,
+   "within_budget": 64,
+   "worst_error": 5.644955618810954e-05,
+   "refused": {}
+  },
+  {
+   "condition": "C7",
+   "rung": "as set",
+   "assumed_modes": 14,
+   "simulations": 64,
+   "resolved": 0,
+   "within_budget": 0,
+   "worst_error": null,
+   "refused": {
+    "aliases within the band": 64
+   }
+  },
+  {
+   "condition": "C7",
+   "rung": "plus half pitch",
+   "assumed_modes": 14,
+   "simulations": 64,
+   "resolved": 64,
+   "within_budget": 64,
+   "worst_error": 0.00029282147964049265,
+   "refused": {}
+  },
+  {
+   "condition": "C7",
+   "rung": "plus shifted",
+   "assumed_modes": 14,
+   "simulations": 64,
+   "resolved": 0,
+   "within_budget": 0,
+   "worst_error": null,
+   "refused": {
+    "aliases within the band": 64
+   }
+  },
+  {
+   "condition": "C7",
+   "rung": "plus quarter pitch",
+   "assumed_modes": 14,
+   "simulations": 64,
+   "resolved": 64,
+   "within_budget": 64,
+   "worst_error": 0.00012162025050421743,
+   "refused": {}
+  }
+ ]
+}

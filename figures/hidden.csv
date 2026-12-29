@@ -1,0 +1,1501 @@
+condition,rung,kx,ky
+C1,as set,8,0
+C1,as set,10,0
+C1,as set,11,0
+C1,as set,12,0
+C1,as set,13,0
+C1,as set,14,0
+C1,as set,15,0
+C1,as set,16,0
+C1,as set,17,0
+C1,as set,18,0
+C1,as set,19,0
+C1,as set,20,0
+C1,as set,21,0
+C1,as set,22,0
+C1,as set,24,0
+C1,as set,26,0
+C1,as set,27,0
+C1,as set,28,0
+C1,as set,29,0
+C1,as set,30,0
+C1,as set,31,0
+C1,as set,32,0
+C1,as set,33,0
+C1,as set,34,0
+C1,as set,35,0
+C1,as set,36,0
+C1,as set,37,0
+C1,as set,38,0
+C1,as set,40,0
+C1,as set,-37,1
+C1,as set,-36,1
+C1,as set,-35,1
+C1,as set,-34,1
+C1,as set,-33,1
+C1,as set,-32,1
+C1,as set,-31,1
+C1,as set,-30,1
+C1,as set,-29,1
+C1,as set,-28,1
+C1,as set,-27,1
+C1,as set,-21,1
+C1,as set,-20,1
+C1,as set,-19,1
+C1,as set,-18,1
+C1,as set,-17,1
+C1,as set,-16,1
+C1,as set,-15,1
+C1,as set,-14,1
+C1,as set,-13,1
+C1,as set,-12,1
+C1,as set,-11,1
+C1,as set,11,1
+C1,as set,12,1
+C1,as set,13,1
+C1,as set,14,1
+C1,as set,15,1
+C1,as set,16,1
+C1,as set,17,1
+C1,as set,18,1
+C1,as set,19,1
+C1,as set,20,1
+C1,as set,21,1
+C1,as set,27,1
+C1,as set,28,1
+C1,as set,29,1
+C1,as set,30,1
+C1,as set,31,1
+C1,as set,32,1
+C1,as set,33,1
+C1,as set,34,1
+C1,as set,35,1
+C1,as set,36,1
+C1,as set,37,1
+C1,as set,-37,2
+C1,as set,-36,2
+C1,as set,-35,2
+C1,as set,-34,2
+C1,as set,-33,2
+C1,as set,-32,2
+C1,as set,-31,2
+C1,as set,-30,2
+C1,as set,-29,2
+C1,as set,-28,2
+C1,as set,-27,2
+C1,as set,-21,2
+C1,as set,-20,2
+C1,as set,-19,2
+C1,as set,-18,2
+C1,as set,-17,2
+C1,as set,-16,2
+C1,as set,-15,2
+C1,as set,-14,2
+C1,as set,-13,2
+C1,as set,-12,2
+C1,as set,-11,2
+C1,as set,11,2
+C1,as set,12,2
+C1,as set,13,2
+C1,as set,14,2
+C1,as set,15,2
+C1,as set,16,2
+C1,as set,17,2
+C1,as set,18,2
+C1,as set,19,2
+C1,as set,20,2
+C1,as set,21,2
+C1,as set,27,2
+C1,as set,28,2
+C1,as set,29,2
+C1,as set,30,2
+C1,as set,31,2
+C1,as set,32,2
+C1,as set,33,2
+C1,as set,34,2
+C1,as set,35,2
+C1,as set,36,2
+C1,as set,37,2
+C1,as set,-37,3
+C1,as set,-36,3
+C1,as set,-35,3
+C1,as set,-34,3
+C1,as set,-33,3
+C1,as set,-32,3
+C1,as set,-31,3
+C1,as set,-30,3
+C1,as set,-29,3
+C1,as set,-28,3
+C1,as set,-27,3
+C1,as set,-21,3
+C1,as set,-20,3
+C1,as set,-19,3
+C1,as set,-18,3
+C1,as set,-17,3
+C1,as set,-16,3
+C1,as set,-15,3
+C1,as set,-14,3
+C1,as set,-13,3
+C1,as set,-12,3
+C1,as set,-11,3
+C1,as set,11,3
+C1,as set,12,3
+C1,as set,13,3
+C1,as set,14,3
+C1,as set,15,3
+C1,as set,16,3
+C1,as set,17,3
+C1,as set,18,3
+C1,as set,19,3
+C1,as set,20,3
+C1,as set,21,3
+C1,as set,27,3
+C1,as set,28,3
+C1,as set,29,3
+C1,as set,30,3
+C1,as set,31,3
+C1,as set,32,3
+C1,as set,33,3
+C1,as set,34,3
+C1,as set,35,3
+C1,as set,36,3
+C1,as set,37,3
+C1,as set,-36,4
+C1,as set,-35,4
+C1,as set,-34,4
+C1,as set,-33,4
+C1,as set,-32,4
+C1,as set,-31,4
+C1,as set,-30,4
+C1,as set,-29,4
+C1,as set,-28,4
+C1,as set,-20,4
+C1,as set,-19,4
+C1,as set,-18,4
+C1,as set,-17,4
+C1,as set,-16,4
+C1,as set,-15,4
+C1,as set,-14,4
+C1,as set,-13,4
+C1,as set,-12,4
+C1,as set,12,4
+C1,as set,13,4
+C1,as set,14,4
+C1,as set,15,4
+C1,as set,16,4
+C1,as set,17,4
+C1,as set,18,4
+C1,as set,19,4
+C1,as set,20,4
+C1,as set,28,4
+C1,as set,29,4
+C1,as set,30,4
+C1,as set,31,4
+C1,as set,32,4
+C1,as set,33,4
+C1,as set,34,4
+C1,as set,35,4
+C1,as set,36,4
+C1,as set,-35,5
+C1,as set,-34,5
+C1,as set,-33,5
+C1,as set,-32,5
+C1,as set,-31,5
+C1,as set,-30,5
+C1,as set,-29,5
+C1,as set,-19,5
+C1,as set,-18,5
+C1,as set,-17,5
+C1,as set,-16,5
+C1,as set,-15,5
+C1,as set,-14,5
+C1,as set,-13,5
+C1,as set,13,5
+C1,as set,14,5
+C1,as set,15,5
+C1,as set,16,5
+C1,as set,17,5
+C1,as set,18,5
+C1,as set,19,5
+C1,as set,29,5
+C1,as set,30,5
+C1,as set,31,5
+C1,as set,32,5
+C1,as set,33,5
+C1,as set,34,5
+C1,as set,35,5
+C1,as set,-32,6
+C1,as set,-16,6
+C1,as set,16,6
+C1,as set,32,6
+C1,as set,-32,8
+C1,as set,-24,8
+C1,as set,-16,8
+C1,as set,-8,8
+C1,as set,0,8
+C1,as set,8,8
+C1,as set,16,8
+C1,as set,24,8
+C1,as set,32,8
+C1,as set,-32,10
+C1,as set,-16,10
+C1,as set,0,10
+C1,as set,16,10
+C1,as set,32,10
+C1,as set,-35,11
+C1,as set,-34,11
+C1,as set,-33,11
+C1,as set,-32,11
+C1,as set,-31,11
+C1,as set,-30,11
+C1,as set,-29,11
+C1,as set,-19,11
+C1,as set,-18,11
+C1,as set,-17,11
+C1,as set,-16,11
+C1,as set,-15,11
+C1,as set,-14,11
+C1,as set,-13,11
+C1,as set,-3,11
+C1,as set,-2,11
+C1,as set,-1,11
+C1,as set,0,11
+C1,as set,1,11
+C1,as set,2,11
+C1,as set,3,11
+C1,as set,13,11
+C1,as set,14,11
+C1,as set,15,11
+C1,as set,16,11
+C1,as set,17,11
+C1,as set,18,11
+C1,as set,19,11
+C1,as set,29,11
+C1,as set,30,11
+C1,as set,31,11
+C1,as set,32,11
+C1,as set,33,11
+C1,as set,34,11
+C1,as set,35,11
+C1,as set,-36,12
+C1,as set,-35,12
+C1,as set,-34,12
+C1,as set,-33,12
+C1,as set,-32,12
+C1,as set,-31,12
+C1,as set,-30,12
+C1,as set,-29,12
+C1,as set,-28,12
+C1,as set,-20,12
+C1,as set,-19,12
+C1,as set,-18,12
+C1,as set,-17,12
+C1,as set,-16,12
+C1,as set,-15,12
+C1,as set,-14,12
+C1,as set,-13,12
+C1,as set,-12,12
+C1,as set,-4,12
+C1,as set,-3,12
+C1,as set,-2,12
+C1,as set,-1,12
+C1,as set,0,12
+C1,as set,1,12
+C1,as set,2,12
+C1,as set,3,12
+C1,as set,4,12
+C1,as set,12,12
+C1,as set,13,12
+C1,as set,14,12
+C1,as set,15,12
+C1,as set,16,12
+C1,as set,17,12
+C1,as set,18,12
+C1,as set,19,12
+C1,as set,20,12
+C1,as set,28,12
+C1,as set,29,12
+C1,as set,30,12
+C1,as set,31,12
+C1,as set,32,12
+C1,as set,33,12
+C1,as set,34,12
+C1,as set,35,12
+C1,as set,36,12
+C1,as set,-37,13
+C1,as set,-36,13
+C1,as set,-35,13
+C1,as set,-34,13
+C1,as set,-33,13
+C1,as set,-32,13
+C1,as set,-31,13
+C1,as set,-30,13
+C1,as set,-29,13
+C1,as set,-28,13
+C1,as set,-27,13
+C1,as set,-21,13
+C1,as set,-20,13
+C1,as set,-19,13
+C1,as set,-18,13
+C1,as set,-17,13
+C1,as set,-16,13
+C1,as set,-15,13
+C1,as set,-14,13
+C1,as set,-13,13
+C1,as set,-12,13
+C1,as set,-11,13
+C1,as set,-5,13
+C1,as set,-4,13
+C1,as set,-3,13
+C1,as set,-2,13
+C1,as set,-1,13
+C1,as set,0,13
+C1,as set,1,13
+C1,as set,2,13
+C1,as set,3,13
+C1,as set,4,13
+C1,as set,5,13
+C1,as set,11,13
+C1,as set,12,13
+C1,as set,13,13
+C1,as set,14,13
+C1,as set,15,13
+C1,as set,16,13
+C1,as set,17,13
+C1,as set,18,13
+C1,as set,19,13
+C1,as set,20,13
+C1,as set,21,13
+C1,as set,27,13
+C1,as set,28,13
+C1,as set,29,13
+C1,as set,30,13
+C1,as set,31,13
+C1,as set,32,13
+C1,as set,33,13
+C1,as set,34,13
+C1,as set,35,13
+C1,as set,36,13
+C1,as set,37,13
+C1,as set,-37,14
+C1,as set,-36,14
+C1,as set,-35,14
+C1,as set,-34,14
+C1,as set,-33,14
+C1,as set,-32,14
+C1,as set,-31,14
+C1,as set,-30,14
+C1,as set,-29,14
+C1,as set,-28,14
+C1,as set,-27,14
+C1,as set,-21,14
+C1,as set,-20,14
+C1,as set,-19,14
+C1,as set,-18,14
+C1,as set,-17,14
+C1,as set,-16,14
+C1,as set,-15,14
+C1,as set,-14,14
+C1,as set,-13,14
+C1,as set,-12,14
+C1,as set,-11,14
+C1,as set,-5,14
+C1,as set,-4,14
+C1,as set,-3,14
+C1,as set,-2,14
+C1,as set,-1,14
+C1,as set,0,14
+C1,as set,1,14
+C1,as set,2,14
+C1,as set,3,14
+C1,as set,4,14
+C1,as set,5,14
+C1,as set,11,14
+C1,as set,12,14
+C1,as set,13,14
+C1,as set,14,14
+C1,as set,15,14
+C1,as set,16,14
+C1,as set,17,14
+C1,as set,18,14
+C1,as set,19,14
+C1,as set,20,14
+C1,as set,21,14
+C1,as set,27,14
+C1,as set,28,14
+C1,as set,29,14
+C1,as set,30,14
+C1,as set,31,14
+C1,as set,32,14
+C1,as set,33,14
+C1,as set,34,14
+C1,as set,35,14
+C1,as set,36,14
+C1,as set,37,14
+C1,as set,-37,15
+C1,as set,-36,15
+C1,as set,-35,15
+C1,as set,-34,15
+C1,as set,-33,15
+C1,as set,-32,15
+C1,as set,-31,15
+C1,as set,-30,15
+C1,as set,-29,15
+C1,as set,-28,15
+C1,as set,-27,15
+C1,as set,-21,15
+C1,as set,-20,15
+C1,as set,-19,15
+C1,as set,-18,15
+C1,as set,-17,15
+C1,as set,-16,15
+C1,as set,-15,15
+C1,as set,-14,15
+C1,as set,-13,15
+C1,as set,-12,15
+C1,as set,-11,15
+C1,as set,-5,15
+C1,as set,-4,15
+C1,as set,-3,15
+C1,as set,-2,15
+C1,as set,-1,15
+C1,as set,0,15
+C1,as set,1,15
+C1,as set,2,15
+C1,as set,3,15
+C1,as set,4,15
+C1,as set,5,15
+C1,as set,11,15
+C1,as set,12,15
+C1,as set,13,15
+C1,as set,14,15
+C1,as set,15,15
+C1,as set,16,15
+C1,as set,17,15
+C1,as set,18,15
+C1,as set,19,15
+C1,as set,20,15
+C1,as set,21,15
+C1,as set,27,15
+C1,as set,28,15
+C1,as set,29,15
+C1,as set,30,15
+C1,as set,31,15
+C1,as set,32,15
+C1,as set,33,15
+C1,as set,34,15
+C1,as set,35,15
+C1,as set,36,15
+C1,as set,37,15
+C1,as set,-36,16
+C1,as set,-35,16
+C1,as set,-34,16
+C1,as set,-33,16
+C1,as set,-32,16
+C1,as set,-31,16
+C1,as set,-30,16
+C1,as set,-29,16
+C1,as set,-28,16
+C1,as set,-27,16
+C1,as set,-26,16
+C1,as set,-24,16
+C1,as set,-22,16
+C1,as set,-21,16
+C1,as set,-20,16
+C1,as set,-19,16
+C1,as set,-18,16
+C1,as set,-17,16
+C1,as set,-16,16
+C1,as set,-15,16
+C1,as set,-14,16
+C1,as set,-13,16
+C1,as set,-12,16
+C1,as set,-11,16
+C1,as set,-10,16
+C1,as set,-8,16
+C1,as set,-6,16
+C1,as set,-5,16
+C1,as set,-4,16
+C1,as set,-3,16
+C1,as set,-2,16
+C1,as set,-1,16
+C1,as set,0,16
+C1,as set,1,16
+C1,as set,2,16
+C1,as set,3,16
+C1,as set,4,16
+C1,as set,5,16
+C1,as set,6,16
+C1,as set,8,16
+C1,as set,10,16
+C1,as set,11,16
+C1,as set,12,16
+C1,as set,13,16
+C1,as set,14,16
+C1,as set,15,16
+C1,as set,16,16
+C1,as set,17,16
+C1,as set,18,16
+C1,as set,19,16
+C1,as set,20,16
+C1,as set,21,16
+C1,as set,22,16
+C1,as set,24,16
+C1,as set,26,16
+C1,as set,27,16
+C1,as set,28,16
+C1,as set,29,16
+C1,as set,30,16
+C1,as set,31,16
+C1,as set,32,16
+C1,as set,33,16
+C1,as set,34,16
+C1,as set,35,16
+C1,as set,36,16
+C1,as set,-36,17
+C1,as set,-35,17
+C1,as set,-34,17
+C1,as set,-33,17
+C1,as set,-32,17
+C1,as set,-31,17
+C1,as set,-30,17
+C1,as set,-29,17
+C1,as set,-28,17
+C1,as set,-27,17
+C1,as set,-21,17
+C1,as set,-20,17
+C1,as set,-19,17
+C1,as set,-18,17
+C1,as set,-17,17
+C1,as set,-16,17
+C1,as set,-15,17
+C1,as set,-14,17
+C1,as set,-13,17
+C1,as set,-12,17
+C1,as set,-11,17
+C1,as set,-5,17
+C1,as set,-4,17
+C1,as set,-3,17
+C1,as set,-2,17
+C1,as set,-1,17
+C1,as set,0,17
+C1,as set,1,17
+C1,as set,2,17
+C1,as set,3,17
+C1,as set,4,17
+C1,as set,5,17
+C1,as set,11,17
+C1,as set,12,17
+C1,as set,13,17
+C1,as set,14,17
+C1,as set,15,17
+C1,as set,16,17
+C1,as set,17,17
+C1,as set,18,17
+C1,as set,19,17
+C1,as set,20,17
+C1,as set,21,17
+C1,as set,27,17
+C1,as set,28,17
+C1,as set,29,17
+C1,as set,30,17
+C1,as set,31,17
+C1,as set,32,17
+C1,as set,33,17
+C1,as set,34,17
+C1,as set,35,17
+C1,as set,36,17
+C1,as set,-35,18
+C1,as set,-34,18
+C1,as set,-33,18
+C1,as set,-32,18
+C1,as set,-31,18
+C1,as set,-30,18
+C1,as set,-29,18
+C1,as set,-28,18
+C1,as set,-27,18
+C1,as set,-21,18
+C1,as set,-20,18
+C1,as set,-19,18
+C1,as set,-18,18
+C1,as set,-17,18
+C1,as set,-16,18
+C1,as set,-15,18
+C1,as set,-14,18
+C1,as set,-13,18
+C1,as set,-12,18
+C1,as set,-11,18
+C1,as set,-5,18
+C1,as set,-4,18
+C1,as set,-3,18
+C1,as set,-2,18
+C1,as set,-1,18
+C1,as set,0,18
+C1,as set,1,18
+C1,as set,2,18
+C1,as set,3,18
+C1,as set,4,18
+C1,as set,5,18
+C1,as set,11,18
+C1,as set,12,18
+C1,as set,13,18
+C1,as set,14,18
+C1,as set,15,18
+C1,as set,16,18
+C1,as set,17,18
+C1,as set,18,18
+C1,as set,19,18
+C1,as set,20,18
+C1,as set,21,18
+C1,as set,27,18
+C1,as set,28,18
+C1,as set,29,18
+C1,as set,30,18
+C1,as set,31,18
+C1,as set,32,18
+C1,as set,33,18
+C1,as set,34,18
+C1,as set,35,18
+C1,as set,-35,19
+C1,as set,-34,19
+C1,as set,-33,19
+C1,as set,-32,19
+C1,as set,-31,19
+C1,as set,-30,19
+C1,as set,-29,19
+C1,as set,-28,19
+C1,as set,-27,19
+C1,as set,-21,19
+C1,as set,-20,19
+C1,as set,-19,19
+C1,as set,-18,19
+C1,as set,-17,19
+C1,as set,-16,19
+C1,as set,-15,19
+C1,as set,-14,19
+C1,as set,-13,19
+C1,as set,-12,19
+C1,as set,-11,19
+C1,as set,-5,19
+C1,as set,-4,19
+C1,as set,-3,19
+C1,as set,-2,19
+C1,as set,-1,19
+C1,as set,0,19
+C1,as set,1,19
+C1,as set,2,19
+C1,as set,3,19
+C1,as set,4,19
+C1,as set,5,19
+C1,as set,11,19
+C1,as set,12,19
+C1,as set,13,19
+C1,as set,14,19
+C1,as set,15,19
+C1,as set,16,19
+C1,as set,17,19
+C1,as set,18,19
+C1,as set,19,19
+C1,as set,20,19
+C1,as set,21,19
+C1,as set,27,19
+C1,as set,28,19
+C1,as set,29,19
+C1,as set,30,19
+C1,as set,31,19
+C1,as set,32,19
+C1,as set,33,19
+C1,as set,34,19
+C1,as set,35,19
+C1,as set,-34,20
+C1,as set,-33,20
+C1,as set,-32,20
+C1,as set,-31,20
+C1,as set,-30,20
+C1,as set,-29,20
+C1,as set,-28,20
+C1,as set,-20,20
+C1,as set,-19,20
+C1,as set,-18,20
+C1,as set,-17,20
+C1,as set,-16,20
+C1,as set,-15,20
+C1,as set,-14,20
+C1,as set,-13,20
+C1,as set,-12,20
+C1,as set,-4,20
+C1,as set,-3,20
+C1,as set,-2,20
+C1,as set,-1,20
+C1,as set,0,20
+C1,as set,1,20
+C1,as set,2,20
+C1,as set,3,20
+C1,as set,4,20
+C1,as set,12,20
+C1,as set,13,20
+C1,as set,14,20
+C1,as set,15,20
+C1,as set,16,20
+C1,as set,17,20
+C1,as set,18,20
+C1,as set,19,20
+C1,as set,20,20
+C1,as set,28,20
+C1,as set,29,20
+C1,as set,30,20
+C1,as set,31,20
+C1,as set,32,20
+C1,as set,33,20
+C1,as set,34,20
+C1,as set,-34,21
+C1,as set,-33,21
+C1,as set,-32,21
+C1,as set,-31,21
+C1,as set,-30,21
+C1,as set,-29,21
+C1,as set,-19,21
+C1,as set,-18,21
+C1,as set,-17,21
+C1,as set,-16,21
+C1,as set,-15,21
+C1,as set,-14,21
+C1,as set,-13,21
+C1,as set,-3,21
+C1,as set,-2,21
+C1,as set,-1,21
+C1,as set,0,21
+C1,as set,1,21
+C1,as set,2,21
+C1,as set,3,21
+C1,as set,13,21
+C1,as set,14,21
+C1,as set,15,21
+C1,as set,16,21
+C1,as set,17,21
+C1,as set,18,21
+C1,as set,19,21
+C1,as set,29,21
+C1,as set,30,21
+C1,as set,31,21
+C1,as set,32,21
+C1,as set,33,21
+C1,as set,34,21
+C1,as set,-32,22
+C1,as set,-16,22
+C1,as set,0,22
+C1,as set,16,22
+C1,as set,32,22
+C1,as set,-32,24
+C1,as set,-24,24
+C1,as set,-16,24
+C1,as set,-8,24
+C1,as set,0,24
+C1,as set,8,24
+C1,as set,16,24
+C1,as set,24,24
+C1,as set,32,24
+C1,as set,-16,26
+C1,as set,0,26
+C1,as set,16,26
+C1,as set,-29,27
+C1,as set,-19,27
+C1,as set,-18,27
+C1,as set,-17,27
+C1,as set,-16,27
+C1,as set,-15,27
+C1,as set,-14,27
+C1,as set,-13,27
+C1,as set,-3,27
+C1,as set,-2,27
+C1,as set,-1,27
+C1,as set,0,27
+C1,as set,1,27
+C1,as set,2,27
+C1,as set,3,27
+C1,as set,13,27
+C1,as set,14,27
+C1,as set,15,27
+C1,as set,16,27
+C1,as set,17,27
+C1,as set,18,27
+C1,as set,19,27
+C1,as set,29,27
+C1,as set,-28,28
+C1,as set,-20,28
+C1,as set,-19,28
+C1,as set,-18,28
+C1,as set,-17,28
+C1,as set,-16,28
+C1,as set,-15,28
+C1,as set,-14,28
+C1,as set,-13,28
+C1,as set,-12,28
+C1,as set,-4,28
+C1,as set,-3,28
+C1,as set,-2,28
+C1,as set,-1,28
+C1,as set,0,28
+C1,as set,1,28
+C1,as set,2,28
+C1,as set,3,28
+C1,as set,4,28
+C1,as set,12,28
+C1,as set,13,28
+C1,as set,14,28
+C1,as set,15,28
+C1,as set,16,28
+C1,as set,17,28
+C1,as set,18,28
+C1,as set,19,28
+C1,as set,20,28
+C1,as set,28,28
+C1,as set,-27,29
+C1,as set,-21,29
+C1,as set,-20,29
+C1,as set,-19,29
+C1,as set,-18,29
+C1,as set,-17,29
+C1,as set,-16,29
+C1,as set,-15,29
+C1,as set,-14,29
+C1,as set,-13,29
+C1,as set,-12,29
+C1,as set,-11,29
+C1,as set,-5,29
+C1,as set,-4,29
+C1,as set,-3,29
+C1,as set,-2,29
+C1,as set,-1,29
+C1,as set,0,29
+C1,as set,1,29
+C1,as set,2,29
+C1,as set,3,29
+C1,as set,4,29
+C1,as set,5,29
+C1,as set,11,29
+C1,as set,12,29
+C1,as set,13,29
+C1,as set,14,29
+C1,as set,15,29
+C1,as set,16,29
+C1,as set,17,29
+C1,as set,18,29
+C1,as set,19,29
+C1,as set,20,29
+C1,as set,21,29
+C1,as set,27,29
+C1,as set,-21,30
+C1,as set,-20,30
+C1,as set,-19,30
+C1,as set,-18,30
+C1,as set,-17,30
+C1,as set,-16,30
+C1,as set,-15,30
+C1,as set,-14,30
+C1,as set,-13,30
+C1,as set,-12,30
+C1,as set,-11,30
+C1,as set,-5,30
+C1,as set,-4,30
+C1,as set,-3,30
+C1,as set,-2,30
+C1,as set,-1,30
+C1,as set,0,30
+C1,as set,1,30
+C1,as set,2,30
+C1,as set,3,30
+C1,as set,4,30
+C1,as set,5,30
+C1,as set,11,30
+C1,as set,12,30
+C1,as set,13,30
+C1,as set,14,30
+C1,as set,15,30
+C1,as set,16,30
+C1,as set,17,30
+C1,as set,18,30
+C1,as set,19,30
+C1,as set,20,30
+C1,as set,21,30
+C1,as set,-21,31
+C1,as set,-20,31
+C1,as set,-19,31
+C1,as set,-18,31
+C1,as set,-17,31
+C1,as set,-16,31
+C1,as set,-15,31
+C1,as set,-14,31
+C1,as set,-13,31
+C1,as set,-12,31
+C1,as set,-11,31
+C1,as set,-5,31
+C1,as set,-4,31
+C1,as set,-3,31
+C1,as set,-2,31
+C1,as set,-1,31
+C1,as set,0,31
+C1,as set,1,31
+C1,as set,2,31
+C1,as set,3,31
+C1,as set,4,31
+C1,as set,5,31
+C1,as set,11,31
+C1,as set,12,31
+C1,as set,13,31
+C1,as set,14,31
+C1,as set,15,31
+C1,as set,16,31
+C1,as set,17,31
+C1,as set,18,31
+C1,as set,19,31
+C1,as set,20,31
+C1,as set,21,31
+C1,as set,-24,32
+C1,as set,-22,32
+C1,as set,-21,32
+C1,as set,-20,32
+C1,as set,-19,32
+C1,as set,-18,32
+C1,as set,-17,32
+C1,as set,-16,32
+C1,as set,-15,32
+C1,as set,-14,32
+C1,as set,-13,32
+C1,as set,-12,32
+C1,as set,-11,32
+C1,as set,-10,32
+C1,as set,-8,32
+C1,as set,-6,32
+C1,as set,-5,32
+C1,as set,-4,32
+C1,as set,-3,32
+C1,as set,-2,32
+C1,as set,-1,32
+C1,as set,0,32
+C1,as set,1,32
+C1,as set,2,32
+C1,as set,3,32
+C1,as set,4,32
+C1,as set,5,32
+C1,as set,6,32
+C1,as set,8,32
+C1,as set,10,32
+C1,as set,11,32
+C1,as set,12,32
+C1,as set,13,32
+C1,as set,14,32
+C1,as set,15,32
+C1,as set,16,32
+C1,as set,17,32
+C1,as set,18,32
+C1,as set,19,32
+C1,as set,20,32
+C1,as set,21,32
+C1,as set,22,32
+C1,as set,24,32
+C1,as set,-21,33
+C1,as set,-20,33
+C1,as set,-19,33
+C1,as set,-18,33
+C1,as set,-17,33
+C1,as set,-16,33
+C1,as set,-15,33
+C1,as set,-14,33
+C1,as set,-13,33
+C1,as set,-12,33
+C1,as set,-11,33
+C1,as set,-5,33
+C1,as set,-4,33
+C1,as set,-3,33
+C1,as set,-2,33
+C1,as set,-1,33
+C1,as set,0,33
+C1,as set,1,33
+C1,as set,2,33
+C1,as set,3,33
+C1,as set,4,33
+C1,as set,5,33
+C1,as set,11,33
+C1,as set,12,33
+C1,as set,13,33
+C1,as set,14,33
+C1,as set,15,33
+C1,as set,16,33
+C1,as set,17,33
+C1,as set,18,33
+C1,as set,19,33
+C1,as set,20,33
+C1,as set,21,33
+C1,as set,-21,34
+C1,as set,-20,34
+C1,as set,-19,34
+C1,as set,-18,34
+C1,as set,-17,34
+C1,as set,-16,34
+C1,as set,-15,34
+C1,as set,-14,34
+C1,as set,-13,34
+C1,as set,-12,34
+C1,as set,-11,34
+C1,as set,-5,34
+C1,as set,-4,34
+C1,as set,-3,34
+C1,as set,-2,34
+C1,as set,-1,34
+C1,as set,0,34
+C1,as set,1,34
+C1,as set,2,34
+C1,as set,3,34
+C1,as set,4,34
+C1,as set,5,34
+C1,as set,11,34
+C1,as set,12,34
+C1,as set,13,34
+C1,as set,14,34
+C1,as set,15,34
+C1,as set,16,34
+C1,as set,17,34
+C1,as set,18,34
+C1,as set,19,34
+C1,as set,20,34
+C1,as set,21,34
+C1,as set,-19,35
+C1,as set,-18,35
+C1,as set,-17,35
+C1,as set,-16,35
+C1,as set,-15,35
+C1,as set,-14,35
+C1,as set,-13,35
+C1,as set,-12,35
+C1,as set,-11,35
+C1,as set,-5,35
+C1,as set,-4,35
+C1,as set,-3,35
+C1,as set,-2,35
+C1,as set,-1,35
+C1,as set,0,35
+C1,as set,1,35
+C1,as set,2,35
+C1,as set,3,35
+C1,as set,4,35
+C1,as set,5,35
+C1,as set,11,35
+C1,as set,12,35
+C1,as set,13,35
+C1,as set,14,35
+C1,as set,15,35
+C1,as set,16,35
+C1,as set,17,35
+C1,as set,18,35
+C1,as set,19,35
+C1,as set,-17,36
+C1,as set,-16,36
+C1,as set,-15,36
+C1,as set,-14,36
+C1,as set,-13,36
+C1,as set,-12,36
+C1,as set,-4,36
+C1,as set,-3,36
+C1,as set,-2,36
+C1,as set,-1,36
+C1,as set,0,36
+C1,as set,1,36
+C1,as set,2,36
+C1,as set,3,36
+C1,as set,4,36
+C1,as set,12,36
+C1,as set,13,36
+C1,as set,14,36
+C1,as set,15,36
+C1,as set,16,36
+C1,as set,17,36
+C1,as set,-15,37
+C1,as set,-14,37
+C1,as set,-13,37
+C1,as set,-3,37
+C1,as set,-2,37
+C1,as set,-1,37
+C1,as set,0,37
+C1,as set,1,37
+C1,as set,2,37
+C1,as set,3,37
+C1,as set,13,37
+C1,as set,14,37
+C1,as set,15,37
+C1,as set,0,38
+C1,as set,0,40
+C1,plus half pitch,16,0
+C1,plus half pitch,26,0
+C1,plus half pitch,27,0
+C1,plus half pitch,28,0
+C1,plus half pitch,29,0
+C1,plus half pitch,30,0
+C1,plus half pitch,31,0
+C1,plus half pitch,32,0
+C1,plus half pitch,33,0
+C1,plus half pitch,34,0
+C1,plus half pitch,35,0
+C1,plus half pitch,36,0
+C1,plus half pitch,37,0
+C1,plus half pitch,38,0
+C1,plus half pitch,-37,1
+C1,plus half pitch,-36,1
+C1,plus half pitch,-35,1
+C1,plus half pitch,-34,1
+C1,plus half pitch,-33,1
+C1,plus half pitch,-32,1
+C1,plus half pitch,-31,1
+C1,plus half pitch,-30,1
+C1,plus half pitch,-29,1
+C1,plus half pitch,-28,1
+C1,plus half pitch,-27,1
+C1,plus half pitch,27,1
+C1,plus half pitch,28,1
+C1,plus half pitch,29,1
+C1,plus half pitch,30,1
+C1,plus half pitch,31,1
+C1,plus half pitch,32,1
+C1,plus half pitch,33,1
+C1,plus half pitch,34,1
+C1,plus half pitch,35,1
+C1,plus half pitch,36,1
+C1,plus half pitch,37,1
+C1,plus half pitch,-37,2
+C1,plus half pitch,-36,2
+C1,plus half pitch,-35,2
+C1,plus half pitch,-34,2
+C1,plus half pitch,-33,2
+C1,plus half pitch,-32,2
+C1,plus half pitch,-31,2
+C1,plus half pitch,-30,2
+C1,plus half pitch,-29,2
+C1,plus half pitch,-28,2
+C1,plus half pitch,-27,2
+C1,plus half pitch,27,2
+C1,plus half pitch,28,2
+C1,plus half pitch,29,2
+C1,plus half pitch,30,2
+C1,plus half pitch,31,2
+C1,plus half pitch,32,2
+C1,plus half pitch,33,2
+C1,plus half pitch,34,2
+C1,plus half pitch,35,2
+C1,plus half pitch,36,2
+C1,plus half pitch,37,2
+C1,plus half pitch,-37,3
+C1,plus half pitch,-36,3
+C1,plus half pitch,-35,3
+C1,plus half pitch,-34,3
+C1,plus half pitch,-33,3
+C1,plus half pitch,-32,3
+C1,plus half pitch,-31,3
+C1,plus half pitch,-30,3
+C1,plus half pitch,-29,3
+C1,plus half pitch,-28,3
+C1,plus half pitch,-27,3
+C1,plus half pitch,27,3
+C1,plus half pitch,28,3
+C1,plus half pitch,29,3
+C1,plus half pitch,30,3
+C1,plus half pitch,31,3
+C1,plus half pitch,32,3
+C1,plus half pitch,33,3
+C1,plus half pitch,34,3
+C1,plus half pitch,35,3
+C1,plus half pitch,36,3
+C1,plus half pitch,37,3
+C1,plus half pitch,-36,4
+C1,plus half pitch,-35,4
+C1,plus half pitch,-34,4
+C1,plus half pitch,-33,4
+C1,plus half pitch,-32,4
+C1,plus half pitch,-31,4
+C1,plus half pitch,-30,4
+C1,plus half pitch,-29,4
+C1,plus half pitch,-28,4
+C1,plus half pitch,28,4
+C1,plus half pitch,29,4
+C1,plus half pitch,30,4
+C1,plus half pitch,31,4
+C1,plus half pitch,32,4
+C1,plus half pitch,33,4
+C1,plus half pitch,34,4
+C1,plus half pitch,35,4
+C1,plus half pitch,36,4
+C1,plus half pitch,-35,5
+C1,plus half pitch,-34,5
+C1,plus half pitch,-33,5
+C1,plus half pitch,-32,5
+C1,plus half pitch,-31,5
+C1,plus half pitch,-30,5
+C1,plus half pitch,-29,5
+C1,plus half pitch,29,5
+C1,plus half pitch,30,5
+C1,plus half pitch,31,5
+C1,plus half pitch,32,5
+C1,plus half pitch,33,5
+C1,plus half pitch,34,5
+C1,plus half pitch,35,5
+C1,plus half pitch,-32,6
+C1,plus half pitch,32,6
+C1,plus half pitch,-32,16
+C1,plus half pitch,-16,16
+C1,plus half pitch,0,16
+C1,plus half pitch,16,16
+C1,plus half pitch,32,16
+C1,plus half pitch,0,26
+C1,plus half pitch,-29,27
+C1,plus half pitch,-3,27
+C1,plus half pitch,-2,27
+C1,plus half pitch,-1,27
+C1,plus half pitch,0,27
+C1,plus half pitch,1,27
+C1,plus half pitch,2,27
+C1,plus half pitch,3,27
+C1,plus half pitch,29,27
+C1,plus half pitch,-28,28
+C1,plus half pitch,-4,28
+C1,plus half pitch,-3,28
+C1,plus half pitch,-2,28
+C1,plus half pitch,-1,28
+C1,plus half pitch,0,28
+C1,plus half pitch,1,28
+C1,plus half pitch,2,28
+C1,plus half pitch,3,28
+C1,plus half pitch,4,28
+C1,plus half pitch,28,28
+C1,plus half pitch,-27,29
+C1,plus half pitch,-5,29
+C1,plus half pitch,-4,29
+C1,plus half pitch,-3,29
+C1,plus half pitch,-2,29
+C1,plus half pitch,-1,29
+C1,plus half pitch,0,29
+C1,plus half pitch,1,29
+C1,plus half pitch,2,29
+C1,plus half pitch,3,29
+C1,plus half pitch,4,29
+C1,plus half pitch,5,29
+C1,plus half pitch,27,29
+C1,plus half pitch,-5,30
+C1,plus half pitch,-4,30
+C1,plus half pitch,-3,30
+C1,plus half pitch,-2,30
+C1,plus half pitch,-1,30
+C1,plus half pitch,0,30
+C1,plus half pitch,1,30
+C1,plus half pitch,2,30
+C1,plus half pitch,3,30
+C1,plus half pitch,4,30
+C1,plus half pitch,5,30
+C1,plus half pitch,-5,31
+C1,plus half pitch,-4,31
+C1,plus half pitch,-3,31
+C1,plus half pitch,-2,31
+C1,plus half pitch,-1,31
+C1,plus half pitch,0,31
+C1,plus half pitch,1,31
+C1,plus half pitch,2,31
+C1,plus half pitch,3,31
+C1,plus half pitch,4,31
+C1,plus half pitch,5,31
+C1,plus half pitch,-16,32
+C1,plus half pitch,-6,32
+C1,plus half pitch,-5,32
+C1,plus half pitch,-4,32
+C1,plus half pitch,-3,32
+C1,plus half pitch,-2,32
+C1,plus half pitch,-1,32
+C1,plus half pitch,0,32
+C1,plus half pitch,1,32
+C1,plus half pitch,2,32
+C1,plus half pitch,3,32
+C1,plus half pitch,4,32
+C1,plus half pitch,5,32
+C1,plus half pitch,6,32
+C1,plus half pitch,16,32
+C1,plus half pitch,-5,33
+C1,plus half pitch,-4,33
+C1,plus half pitch,-3,33
+C1,plus half pitch,-2,33
+C1,plus half pitch,-1,33
+C1,plus half pitch,0,33
+C1,plus half pitch,1,33
+C1,plus half pitch,2,33
+C1,plus half pitch,3,33
+C1,plus half pitch,4,33
+C1,plus half pitch,5,33
+C1,plus half pitch,-5,34
+C1,plus half pitch,-4,34
+C1,plus half pitch,-3,34
+C1,plus half pitch,-2,34
+C1,plus half pitch,-1,34
+C1,plus half pitch,0,34
+C1,plus half pitch,1,34
+C1,plus half pitch,2,34
+C1,plus half pitch,3,34
+C1,plus half pitch,4,34
+C1,plus half pitch,5,34
+C1,plus half pitch,-5,35
+C1,plus half pitch,-4,35
+C1,plus half pitch,-3,35
+C1,plus half pitch,-2,35
+C1,plus half pitch,-1,35
+C1,plus half pitch,0,35
+C1,plus half pitch,1,35
+C1,plus half pitch,2,35
+C1,plus half pitch,3,35
+C1,plus half pitch,4,35
+C1,plus half pitch,5,35
+C1,plus half pitch,-4,36
+C1,plus half pitch,-3,36
+C1,plus half pitch,-2,36
+C1,plus half pitch,-1,36
+C1,plus half pitch,0,36
+C1,plus half pitch,1,36
+C1,plus half pitch,2,36
+C1,plus half pitch,3,36
+C1,plus half pitch,4,36
+C1,plus half pitch,-3,37
+C1,plus half pitch,-2,37
+C1,plus half pitch,-1,37
+C1,plus half pitch,0,37
+C1,plus half pitch,1,37
+C1,plus half pitch,2,37
+C1,plus half pitch,3,37
+C1,plus half pitch,0,38
+C1,plus shifted,16,0
+C1,plus shifted,32,0
+C1,plus shifted,-8,8
+C1,plus shifted,24,8
+C1,plus shifted,-16,10
+C1,plus shifted,-19,11
+C1,plus shifted,-18,11
+C1,plus shifted,-17,11
+C1,plus shifted,-16,11
+C1,plus shifted,-15,11
+C1,plus shifted,-14,11
+C1,plus shifted,-13,11
+C1,plus shifted,-20,12
+C1,plus shifted,-19,12
+C1,plus shifted,-18,12
+C1,plus shifted,-17,12
+C1,plus shifted,-16,12
+C1,plus shifted,-15,12
+C1,plus shifted,-14,12
+C1,plus shifted,-13,12
+C1,plus shifted,-12,12
+C1,plus shifted,-21,13
+C1,plus shifted,-20,13
+C1,plus shifted,-19,13
+C1,plus shifted,-18,13
+C1,plus shifted,-17,13
+C1,plus shifted,-16,13
+C1,plus shifted,-15,13
+C1,plus shifted,-14,13
+C1,plus shifted,-13,13
+C1,plus shifted,-12,13
+C1,plus shifted,-11,13
+C1,plus shifted,-21,14
+C1,plus shifted,-20,14
+C1,plus shifted,-19,14
+C1,plus shifted,-18,14
+C1,plus shifted,-17,14
+C1,plus shifted,-16,14
+C1,plus shifted,-15,14
+C1,plus shifted,-14,14
+C1,plus shifted,-13,14
+C1,plus shifted,-12,14
+C1,plus shifted,-11,14
+C1,plus shifted,-21,15
+C1,plus shifted,-20,15
+C1,plus shifted,-19,15
+C1,plus shifted,-18,15
+C1,plus shifted,-17,15
+C1,plus shifted,-16,15
+C1,plus shifted,-15,15
+C1,plus shifted,-14,15
+C1,plus shifted,-13,15
+C1,plus shifted,-12,15
+C1,plus shifted,-11,15
+C1,plus shifted,-32,16
+C1,plus shifted,-22,16
+C1,plus shifted,-21,16
+C1,plus shifted,-20,16
+C1,plus shifted,-19,16
+C1,plus shifted,-18,16
+C1,plus shifted,-17,16
+C1,plus shifted,-16,16
+C1,plus shifted,-15,16
+C1,plus shifted,-14,16
+C1,plus shifted,-13,16
+C1,plus shifted,-12,16
+C1,plus shifted,-11,16
+C1,plus shifted,-10,16
+C1,plus shifted,0,16
+C1,plus shifted,16,16
+C1,plus shifted,32,16
+C1,plus shifted,-21,17
+C1,plus shifted,-20,17
+C1,plus shifted,-19,17
+C1,plus shifted,-18,17
+C1,plus shifted,-17,17
+C1,plus shifted,-16,17
+C1,plus shifted,-15,17
+C1,plus shifted,-14,17
+C1,plus shifted,-13,17
+C1,plus shifted,-12,17
+C1,plus shifted,-11,17
+C1,plus shifted,-21,18
+C1,plus shifted,-20,18
+C1,plus shifted,-19,18
+C1,plus shifted,-18,18
+C1,plus shifted,-17,18
+C1,plus shifted,-16,18
+C1,plus shifted,-15,18
+C1,plus shifted,-14,18
+C1,plus shifted,-13,18
+C1,plus shifted,-12,18
+C1,plus shifted,-11,18
+C1,plus shifted,-21,19
+C1,plus shifted,-20,19
+C1,plus shifted,-19,19
+C1,plus shifted,-18,19
+C1,plus shifted,-17,19
+C1,plus shifted,-16,19
+C1,plus shifted,-15,19
+C1,plus shifted,-14,19
+C1,plus shifted,-13,19
+C1,plus shifted,-12,19
+C1,plus shifted,-11,19
+C1,plus shifted,-20,20
+C1,plus shifted,-19,20
+C1,plus shifted,-18,20
+C1,plus shifted,-17,20
+C1,plus shifted,-16,20
+C1,plus shifted,-15,20
+C1,plus shifted,-14,20
+C1,plus shifted,-13,20
+C1,plus shifted,-12,20
+C1,plus shifted,-19,21
+C1,plus shifted,-18,21
+C1,plus shifted,-17,21
+C1,plus shifted,-16,21
+C1,plus shifted,-15,21
+C1,plus shifted,-14,21
+C1,plus shifted,-13,21
+C1,plus shifted,-16,22
+C1,plus shifted,-24,24
+C1,plus shifted,8,24
+C1,plus shifted,-29,27
+C1,plus shifted,29,27
+C1,plus shifted,-28,28
+C1,plus shifted,28,28
+C1,plus shifted,-27,29
+C1,plus shifted,27,29
+C1,plus shifted,-16,32
+C1,plus shifted,0,32
+C1,plus shifted,16,32
+C1,plus quarter pitch,32,0
+C1,plus quarter pitch,0,32

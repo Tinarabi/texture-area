@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Shift or refine the scan</title>
+<style>
+:root{--bg:#faf9f3;--ink:#142f37;--soft:#52666a;--line:#d3dbd8;--a:#08686c;--b:#a23d15}
+@media(prefers-color-scheme:dark){:root{--bg:#11191b;--ink:#e4ebea;--soft:#a2b1b1;--line:#334144;--a:#6cc5c5;--b:#f09a72}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1000px;padding:16px 12px 40px;overflow-wrap:break-word}
+h1{font:normal 2rem/1.2 Georgia,serif;margin:.3em 0}h2{font:normal 1.4rem/1.3 Georgia,serif;margin:1.4em 0 .2em}h3{font-size:1rem;margin:1em 0 .1em}p{max-width:72ch}.soft{color:var(--soft);font-size:.92rem}
+form{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;padding:12px 0;border-block:1px solid var(--line)}label{font-size:.92rem;display:block;flex:1 1 220px;min-width:0}
+select,button,input{display:block;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}select,input[type=range]{width:100%}
+input[type=range]{border:0;padding:0;accent-color:var(--a)}:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.head{font-size:1.3rem;line-height:1.3;font-weight:700;margin:.6em 0 .2em;color:var(--b);font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--soft);font-size:13px}a{color:var(--a)}
+</style></head><body>
+<h1>Shift or refine the scan</h1>
+<noscript><p>This page needs JavaScript. The main result is in <a href="../figures/errors.svg">this figure</a>.</p></noscript>
+<p><strong>Everything on this page is simulated.</strong> No measured surface is shown, and every area is geometric: it says nothing about electrical access.</p>
+
+<h2>Two waves, one set of samples</h2>
+<p>A slow wave of 0.125 cycles/μm and a faster one, both on a 16 μm line. Move the scan and see whether the samples still coincide.</p>
+<form id="pair">
+<label for="pitch">Pitch of the scan<select id="pitch"><option value="1">1 μm</option><option value="0.8">0.8 μm</option><option value="0.5">0.5 μm</option><option value="0.4">0.4 μm</option><option value="0.25">0.25 μm</option></select></label>
+<label for="shift">Start of the scan: <output id="shiftv"></output><input id="shift" type="range" min="0" max="0.95" step="0.05" value="0"></label>
+<label for="second">Second scan, same pitch, later by<select id="second"><option value="0">No second scan</option><option value="0.25">0.25 pitch</option><option value="0.5">0.5 pitch</option></select></label>
+<label for="rival">Fast wave<select id="rival"><option value="named">1.125 cycles/μm, always</option><option value="copy">The one that copies the first scan</option></select></label>
+<label for="kind">Each sample is<select id="kind"><option value="point">A point</option><option value="pixel">An average over one pitch</option></select></label>
+<button type="reset">Reset</button><button type="button" id="save">Save values</button>
+</form>
+<div id="label" class="head" role="status"></div>
+<p id="why" aria-live="polite"></p>
+<h3>Both sets of samples, one on the other</h3><div id="p0"></div>
+<h3 style="color:var(--a)">Slow wave</h3><div id="p1"></div>
+<h3 style="color:var(--b)" id="fastname">Fast wave</h3><div id="p2"></div>
+<p class="soft">Rings are samples of the slow wave, dots of the fast wave. Squares mark the second scan. Lines are the continuous surfaces. All plots share the position axis. Each takes its height scale from what it draws, so a much taller fast wave has a different scale. No noise.</p>
+
+<h2>Surfaces chosen blind</h2>
+<p>Seven conditions, 64 surfaces each, chosen by another automated worker and opened after the rule was fixed. Each mark is one surface: how far the reported area is from the true one. A cross is a surface the test refused; it is placed at the value the fit would have given. Resolved means the fit passed its own checks under the frequency limit it was told. It does not mean the area is right. Saved rows hold the same: for a surface with resolved 0, relative_error is the value the fit would have given.</p>
+<form id="blind">
+<label for="cond">Condition<select id="cond"></select></label>
+<label for="rung">Scans<select id="rung"></select></label>
+<button type="reset">Reset</button><button type="button" id="table">Save these rows</button>
+</form>
+<div id="count" class="head" role="status"></div>
+<p id="about" aria-live="polite"></p>
+<div id="strip"></div>
+<p class="soft">Shaded: within 2% of the true area. The horizontal axis keeps one scale for all conditions. All rows: <a href="../blind/rows.csv">blind/rows.csv</a>. Text: <a href="../article.md">article.md</a>.</p>
+<script>
+const D=/*DATA*/null,$=i=>document.getElementById(i);
+const f3=v=>v.toFixed(3),AMP=D.rms_um*Math.SQRT2,SLOW=D.slow;
+function ratio(f,amp){const k=2*Math.PI*f*amp;let s=0;for(let i=0;i<4096;i++)s+=Math.hypot(1,k*Math.cos(2*Math.PI*(i+.5)/4096));return s/4096}
+const gain=(f,kind,p)=>{if(kind==='point')return 1;const t=Math.PI*f*p;return t===0?1:Math.sin(t)/t};
+function compute(p,shift,second,rival,kind){
+ const origins=[shift*p];if(second>0)origins.push((shift+second)*p);
+ const xs=origins.map(o=>{const out=[];for(let n=0;o+n*p<=16+1e-9;n++)out.push(o+n*p);return out});
+ const slow={f:SLOW,phase:D.phase,amp:AMP};let fast={f:D.fast,phase:D.phase,amp:AMP};
+ if(rival==='copy'){const f=SLOW+1/p;fast={f,phase:D.phase-2*Math.PI*shift,amp:AMP*gain(SLOW,kind,p)/gain(f,kind,p)}}
+ const z=(w,x)=>gain(w.f,kind,p)*w.amp*Math.sin(2*Math.PI*w.f*x+w.phase);
+ const each=xs.map(s=>Math.max(...s.map(x=>Math.abs(z(slow,x)-z(fast,x)))));
+ return{pitch_um:p,origins_um:origins,sample:kind,slow,fast,difference_um:Math.max(...each),difference_by_scan_um:each,
+  area:[ratio(slow.f,Math.abs(slow.amp)),ratio(fast.f,Math.abs(fast.amp))],
+  samples:[slow,fast].map(w=>xs.map(s=>s.map(x=>[x,z(w,x)])))}}
+function words(s){
+ const same=s.difference_um<1e-9,[a,b]=s.area,rms=Math.abs(s.fast.amp)/Math.SQRT2*1000;
+ const head=same?`Same samples. Area ${f3(a)} or ${f3(b)} × footprint`:`Samples differ by up to ${(s.difference_um*1000).toFixed(0)} nm`;
+ let why=`Fast wave: ${s.fast.f.toFixed(3)} cycles/μm, ${rms.toFixed(0)} nm RMS. Slow wave: 0.125 cycles/μm, ${(D.rms_um*1000).toFixed(0)} nm RMS. `;
+ if(same)why+='These scans cannot tell which surface was scanned.';
+ else if(s.origins_um.length>1&&s.difference_by_scan_um[0]<1e-9)why+='The first scan cannot tell them apart. The second one can.';
+ else why+='These scans separate this pair. Other surfaces still give the same samples; choose the fast wave that copies the first scan.';
+ return[head,why]}
+const read=()=>compute(+$('pitch').value,+$('shift').value,+$('second').value,$('rival').value,$('kind').value);
+let state,shown;
+function plot(el,s,waves,lines){
+ const W=Math.max(270,el.clientWidth),H=180,L=46,R=8,M=Math.max(.4,...waves.flatMap(w=>lines?[Math.abs([s.slow,s.fast][w].amp)]:s.samples[w].flat().map(q=>Math.abs(q[1]))));
+ const X=x=>L+x/16*(W-L-R),Y=z=>84-z/M*62,col=['var(--a)','var(--b)'];
+ let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Height in nanometres against position in micrometres">`;
+ const tick=Math.round(M*1000);
+ for(const v of[-1,0,1])g+=`<path d="M${L} ${Y(v*M)}H${W-R}" stroke="var(--line)"/><text x="${L-5}" y="${Y(v*M)+4}" text-anchor="end">${v<0?'−':''}${Math.abs(v*tick)}</text>`;
+ for(const v of[0,4,8,12,16])g+=`<text x="${X(v)}" y="162" text-anchor="${v===16?'end':'middle'}">${v}</text>`;
+ g+=`<text x="0" y="11">height (nm)</text><text x="${W-R}" y="178" text-anchor="end">position (μm)</text>`;
+ for(const w of waves){const q=[s.slow,s.fast][w];
+  if(lines){let d='';for(let j=0;j<=1600;j++){const x=j/100;d+=(j?'L':'M')+X(x).toFixed(1)+' '+Y(q.amp*Math.sin(2*Math.PI*q.f*x+q.phase)).toFixed(1)}
+   g+=`<path d="${d}" fill="none" stroke="${col[w]}" stroke-width="1.4"/>`}
+  s.samples[w].forEach((scan,i)=>{const r=w?2.5:5;for(const[x,z]of scan){const px=X(x),py=Y(z),paint=w?`fill="${col[w]}"`:`fill="none" stroke="${col[w]}" stroke-width="1.8"`;
+   g+=i?`<rect x="${(px-r).toFixed(1)}" y="${(py-r).toFixed(1)}" width="${2*r}" height="${2*r}" ${paint}/>`:`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r}" ${paint}/>`}})}
+ el.innerHTML=g+'</svg>'}
+function pairUpdate(){
+ state=read();const[head,why]=words(state);
+ $('shiftv').textContent=state.origins_um[0].toFixed(3)+' μm';$('label').textContent=head;$('why').textContent=why;
+ $('fastname').textContent=`Fast wave, ${state.fast.f.toFixed(3)} cycles/μm`;
+ plot($('p0'),state,[0,1],false);plot($('p1'),state,[0],true);plot($('p2'),state,[1],true)}
+function pick(){
+ const c=D.conditions[+$('cond').value],names=Object.keys(c.rungs),n=names.includes($('rung').value)?$('rung').value:names[0];
+ return{c,n,r:c.rungs[n]}}
+function fillRungs(){const c=D.conditions[+$('cond').value],keep=$('rung').value;
+ $('rung').innerHTML=Object.keys(c.rungs).map(n=>`<option value="${n}">${D.rung_names[n]}</option>`).join('');
+ if(keep in c.rungs)$('rung').value=keep}
+function blindUpdate(){
+ const{c,n,r}=pick(),v=r.rows,res=v.filter(q=>q[2]),good=res.filter(q=>Math.abs(q[1])<=.02).length;
+ $('count').textContent=res.length?`${res.length} of ${v.length} resolved, ${good} within 2%, ${res.length-good} false`:`0 of ${v.length} resolved: every surface refused`;
+ const h=r.hidden;
+ let t=`${c.id}, ${c.role}. Surface waves up to ${c.surface_modes} cycles per 16 μm, limit given to the test ${c.assumed_modes}, ${c.acquisition==='pixel'?'pixel averages':'point samples'}, noise ${c.noise_sd_nm} nm. `;
+ t+=c.added_component?'One ripple lies above the limit. ':'';
+ t+=r.reason?`Reason for refusal: ${r.reason}. `:'';
+ t+=h.count===0?'No wave above the limit, up to 40 cycles per footprint, is hidden from these scans.':`${h.count} waves above the limit, up to 40 cycles per footprint, can leave no trace; the lowest is ${h.lowest_cycles_per_um.toFixed(3)} cycles/μm.`;
+ $('about').textContent=t;
+ const W=Math.max(270,$('strip').clientWidth),H=150,L=12,R=12,lim=15,X=e=>L+(e*100+lim)/(lim+3)*(W-L-R);
+ let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Error of the reported area for each surface, in percent"><rect x="${X(-.02)}" y="10" width="${X(.02)-X(-.02)}" height="96" fill="var(--line)"/>`;
+ for(const e of[-15,-10,-5,0])g+=`<path d="M${X(e/100)} 106v5" stroke="var(--soft)"/><text x="${X(e/100)}" y="126" text-anchor="middle">${e<0?'−':''}${Math.abs(e)}</text>`;
+ g+=`<text x="${W-R}" y="146" text-anchor="end">error of reported area (%)</text>`;
+ v.forEach((q,i)=>{const x=X(q[1]),y=18+(i%16)*5.4;g+=q[2]?`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.6" fill="${Math.abs(q[1])<=.02?'var(--a)':'var(--b)'}"/>`:`<path d="M${(x-2.5).toFixed(1)} ${(y-2.5).toFixed(1)}l5 5m0 -5l-5 5" stroke="var(--soft)"/>`});
+ $('strip').innerHTML=g+'</svg>';
+ shown={source:'simulated',condition:c.id,scans:D.rung_names[n],columns:['seed','relative_error','resolved'],note:'where resolved is 0, relative_error is the value the refused fit would have given',rows:v}}
+function save(name,obj){const u=URL.createObjectURL(new Blob([JSON.stringify(obj,null,1)+'\n'],{type:'application/json'})),e=document.createElement('a');e.href=u;e.download=name;e.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+$('cond').innerHTML=D.conditions.map((c,i)=>`<option value="${i}">${c.id}: ${c.role}</option>`).join('');
+const resetPair=()=>{$('pitch').value='1';$('shift').value=0;$('second').value='0';$('rival').value='named';$('kind').value='point';pairUpdate()};
+const resetBlind=()=>{$('cond').value=D.start;fillRungs();$('rung').value='as set';blindUpdate()};
+$('pair').addEventListener('input',pairUpdate);$('blind').addEventListener('input',e=>{if(e.target.id==='cond')fillRungs();blindUpdate()});
+for(const[id,fn]of[['pair',resetPair],['blind',resetBlind]]){$(id).addEventListener('submit',e=>e.preventDefault());$(id).addEventListener('reset',()=>setTimeout(fn))}
+$('save').onclick=()=>save('pair.json',{source:'simulated',label:words(state)[0],...state});
+$('table').onclick=()=>save('rows.json',shown);
+let wide=0;new ResizeObserver(()=>{if(innerWidth!==wide){wide=innerWidth;pairUpdate();blindUpdate()}}).observe(document.body);resetPair();resetBlind();
+</script></body></html>

@@ -1,0 +1,1392 @@
+{
+ "source": "simulated",
+ "units": {
+  "length": "um",
+  "noise": "nm",
+  "rms": "nm",
+  "wave": "cycles per footprint",
+  "area_ratio": "1"
+ },
+ "footprint_um": 16.0,
+ "rule": {
+  "budget": 0.02,
+  "share": 0.95
+ },
+ "pair": {
+  "area": [
+   {
+    "frequency": 0.125,
+    "gauss_legendre": 1.0190064749529562,
+    "adaptive_simpson": 1.0190064749529555,
+    "elliptic": 1.0190064749529562
+   },
+   {
+    "frequency": 1.125,
+    "gauss_legendre": 1.9441355949002483,
+    "adaptive_simpson": 1.944135594900247,
+    "elliptic": 1.944135594900247
+   }
+  ],
+  "max_difference_um": 2.8033131371785203e-15,
+  "shifted": [
+   {
+    "origin_um": 0.0,
+    "same_phase_difference_um": 2.8033131371785203e-15,
+    "restoring_phase_rad": 0.7,
+    "restored_difference_um": 2.8033131371785203e-15,
+    "restored_at_origin_0_um": 2.8033131371785203e-15
+   },
+   {
+    "origin_um": 0.1,
+    "same_phase_difference_um": 0.2082716718609598,
+    "restoring_phase_rad": 0.07168146928204133,
+    "restored_difference_um": 3.464676462394678e-15,
+    "restored_at_origin_0_um": 0.20244381875449713
+   },
+   {
+    "origin_um": 0.25,
+    "same_phase_difference_um": 0.4969256037740305,
+    "restoring_phase_rad": 5.41238898038469,
+    "restored_difference_um": 5.315192730392937e-15,
+    "restored_at_origin_0_um": 0.4981778961862521
+   },
+   {
+    "origin_um": 0.5,
+    "same_phase_difference_um": 0.6739812879295977,
+    "restoring_phase_rad": 3.8415926535897933,
+    "restored_difference_um": 3.3029134982598407e-15,
+    "restored_at_origin_0_um": 0.7045299372610897
+   },
+   {
+    "origin_um": 0.75,
+    "same_phase_difference_um": 0.4802854914294162,
+    "restoring_phase_rad": 2.2707963267948967,
+    "restored_difference_um": 2.789435349370706e-15,
+    "restored_at_origin_0_um": 0.4981778961862514
+   }
+  ],
+  "refined": [
+   {
+    "pitch_um": 1.0,
+    "samples": 17,
+    "pair_difference_um": 2.8033131371785203e-15,
+    "partner_cycles_per_um": 1.125,
+    "partner_difference_um": 2.8033131371785203e-15,
+    "partner_area_ratio": 1.944135594900247
+   },
+   {
+    "pitch_um": 0.5,
+    "samples": 33,
+    "pair_difference_um": 0.6739812879295977,
+    "partner_cycles_per_um": 2.125,
+    "partner_difference_um": 5.093148125467906e-15,
+    "partner_area_ratio": 3.2362292240329946
+   },
+   {
+    "pitch_um": 0.25,
+    "samples": 65,
+    "pair_difference_um": 0.6739812879295977,
+    "partner_cycles_per_um": 4.125,
+    "partner_difference_um": 3.6914915568786455e-15,
+    "partner_area_ratio": 5.975958140759783
+   },
+   {
+    "pitch_um": 0.125,
+    "samples": 129,
+    "pair_difference_um": 0.6739812879295977,
+    "partner_cycles_per_um": 8.125,
+    "partner_difference_um": 2.6104118866498993e-14,
+    "partner_area_ratio": 11.574749178698216
+   }
+  ],
+  "pixel": [
+   {
+    "pitch_um": 1.0,
+    "gains": [
+     0.9744953584044327,
+     -0.10827726204493694
+    ],
+    "pair_difference_um": 0.38142286317661
+   },
+   {
+    "pitch_um": 0.5,
+    "gains": [
+     0.9935868511442058,
+     0.5550109350682481
+    ],
+    "pair_difference_um": 0.5218629652181968
+   },
+   {
+    "pitch_um": 0.25,
+    "gains": [
+     0.9983943930356184,
+     0.8748688690800827
+    ],
+    "pair_difference_um": 0.6312721930159698
+   },
+   {
+    "pitch_um": 0.125,
+    "gains": [
+     0.9995984531496791,
+     0.9677867600148842
+    ],
+    "pair_difference_um": 0.6629904099111492
+   }
+  ]
+ },
+ "conditions": [
+  {
+   "id": "C1",
+   "role": "easy control: low band, generous assumption, little noise",
+   "surface_modes": 5,
+   "assumed_modes": 6,
+   "acquisition": "point",
+   "noise_sd_nm": 2.5,
+   "rms_nm": 230,
+   "added_component": null,
+   "inside_assumption": true,
+   "surfaces": 64,
+   "true_ratio": [
+    1.0397306932349042,
+    1.0589226256881856
+   ],
+   "power_outside_assumed": 0.0,
+   "mesh_worst_gap": 9.828931298527799e-06,
+   "rungs": {
+    "as set": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 1126,
+      "lowest_cycles_per_um": 0.5,
+      "lowest_wave": [
+       8,
+       0
+      ],
+      "sine_area_ratio": 1.2243985685020236
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.00015489763585541105,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus half pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 240,
+      "lowest_cycles_per_um": 1.0,
+      "lowest_wave": [
+       16,
+       0
+      ],
+      "sine_area_ratio": 1.700310032650654
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 7.620039158628966e-05,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus shifted": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.25
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 132,
+      "lowest_cycles_per_um": 0.7071067811865476,
+      "lowest_wave": [
+       -8,
+       8
+      ],
+      "sine_area_ratio": 1.404822850473819
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.00011185918890599389,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus quarter pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.25,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 2,
+      "lowest_cycles_per_um": 2.0,
+      "lowest_wave": [
+       32,
+       0
+      ],
+      "sine_area_ratio": 2.8575214244287515
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 4.2698210133362835e-05,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "role": "power-law spectrum within the limit, two shifted scans",
+   "surface_modes": 8,
+   "assumed_modes": 8,
+   "acquisition": "pixel",
+   "noise_sd_nm": 7.5,
+   "rms_nm": 270,
+   "added_component": null,
+   "inside_assumption": true,
+   "surfaces": 64,
+   "true_ratio": [
+    1.031749557971406,
+    1.0784774272338498
+   ],
+   "power_outside_assumed": 0.0,
+   "mesh_worst_gap": 2.062082465004167e-05,
+   "rungs": {
+    "as set": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.375
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 428,
+      "lowest_cycles_per_um": 0.7071067811865476,
+      "lowest_wave": [
+       -8,
+       8
+      ],
+      "sine_area_ratio": 1.5244491439539496
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.000709191671641296,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus half pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.375
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 122,
+      "lowest_cycles_per_um": 1.0,
+      "lowest_wave": [
+       16,
+       0
+      ],
+      "sine_area_ratio": 1.889587156528193
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0003497731665367265,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus shifted": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.375
+      ],
+      [
+       1.0,
+       0.25
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 428,
+      "lowest_cycles_per_um": 0.7071067811865476,
+      "lowest_wave": [
+       -8,
+       8
+      ],
+      "sine_area_ratio": 1.5244491439539496
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0006801210382645362,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus quarter pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.375
+      ],
+      [
+       0.25,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 2,
+      "lowest_cycles_per_um": 2.0,
+      "lowest_wave": [
+       32,
+       0
+      ],
+      "sine_area_ratio": 3.283086596129896
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0002205792753107172,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "C3",
+   "role": "borderline: band close to what two unequal grids separate",
+   "surface_modes": 12,
+   "assumed_modes": 12,
+   "acquisition": "point",
+   "noise_sd_nm": 11.0,
+   "rms_nm": 190,
+   "added_component": null,
+   "inside_assumption": true,
+   "surfaces": 64,
+   "true_ratio": [
+    1.1556324925689607,
+    1.1837656329678117
+   ],
+   "power_outside_assumed": 0.0,
+   "mesh_worst_gap": 0.00012561095488872187,
+   "rungs": {
+    "as set": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.6956521739130435,
+       0.13
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 10,
+      "lowest_cycles_per_um": 1.6875,
+      "lowest_wave": [
+       27,
+       0
+      ],
+      "sine_area_ratio": 2.1386646399051186
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0025483203184495373,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus half pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.6956521739130435,
+       0.13
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 2,
+      "lowest_cycles_per_um": 2.4375,
+      "lowest_wave": [
+       39,
+       0
+      ],
+      "sine_area_ratio": 2.874011186650834
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0012950926852548506,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus shifted": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.6956521739130435,
+       0.13
+      ],
+      [
+       1.0,
+       0.25
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 0,
+      "lowest_cycles_per_um": null,
+      "lowest_wave": null,
+      "sine_area_ratio": null
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0017088177069726207,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus quarter pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.6956521739130435,
+       0.13
+      ],
+      [
+       0.25,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 0,
+      "lowest_cycles_per_um": null,
+      "lowest_wave": null,
+      "sine_area_ratio": null
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.000701719802776557,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "C4",
+   "role": "borderline: heavy noise at a moderate band",
+   "surface_modes": 10,
+   "assumed_modes": 11,
+   "acquisition": "pixel",
+   "noise_sd_nm": 37.0,
+   "rms_nm": 290,
+   "added_component": null,
+   "inside_assumption": true,
+   "surfaces": 64,
+   "true_ratio": [
+    1.2402672713741836,
+    1.269137676188015
+   ],
+   "power_outside_assumed": 0.0,
+   "mesh_worst_gap": 0.00010070057636901719,
+   "rungs": {
+    "as set": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 234,
+      "lowest_cycles_per_um": 1.0,
+      "lowest_wave": [
+       16,
+       0
+      ],
+      "sine_area_ratio": 1.9869027700195891
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.004129227465269558,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus shifted": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ],
+      [
+       1.0,
+       0.25
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 234,
+      "lowest_cycles_per_um": 1.0,
+      "lowest_wave": [
+       16,
+       0
+      ],
+      "sine_area_ratio": 1.9869027700195891
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.003830330813012983,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus quarter pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.25,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 2,
+      "lowest_cycles_per_um": 2.0,
+      "lowest_wave": [
+       32,
+       0
+      ],
+      "sine_area_ratio": 3.498098951815184
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.001641288491929016,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "C5",
+   "role": "may fail: no hard upper frequency in the surface",
+   "surface_modes": 15,
+   "assumed_modes": 8,
+   "acquisition": "point",
+   "noise_sd_nm": 3.5,
+   "rms_nm": 260,
+   "added_component": null,
+   "inside_assumption": false,
+   "surfaces": 64,
+   "true_ratio": [
+    1.0068750477494315,
+    1.0216125487095118
+   ],
+   "power_outside_assumed": 0.004861576718984729,
+   "mesh_worst_gap": 4.778344535827372e-06,
+   "rungs": {
+    "as set": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ],
+     "verdict": "no accuracy claim",
+     "hidden": {
+      "separable": true,
+      "count": 446,
+      "lowest_cycles_per_um": 1.0,
+      "lowest_wave": [
+       16,
+       0
+      ],
+      "sine_area_ratio": 1.8415459188269268
+     },
+     "simulations": 64,
+     "resolved": 0,
+     "unresolved": 64,
+     "within_budget": 0,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 64,
+     "noise would add too much area": 0,
+     "fraction_within": null,
+     "worst_error": null,
+     "interval_95": null
+    },
+    "plus shifted": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ],
+      [
+       1.0,
+       0.25
+      ]
+     ],
+     "verdict": "no accuracy claim",
+     "hidden": {
+      "separable": true,
+      "count": 56,
+      "lowest_cycles_per_um": 1.4142135623730951,
+      "lowest_wave": [
+       -16,
+       16
+      ],
+      "sine_area_ratio": 2.3770998825529914
+     },
+     "simulations": 64,
+     "resolved": 0,
+     "unresolved": 64,
+     "within_budget": 0,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 64,
+     "noise would add too much area": 0,
+     "fraction_within": null,
+     "worst_error": null,
+     "interval_95": null
+    },
+    "plus quarter pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.25,
+       0.0
+      ]
+     ],
+     "verdict": "no accuracy claim",
+     "hidden": {
+      "separable": true,
+      "count": 2,
+      "lowest_cycles_per_um": 2.0,
+      "lowest_wave": [
+       32,
+       0
+      ],
+      "sine_area_ratio": 3.176085849178579
+     },
+     "simulations": 64,
+     "resolved": 0,
+     "unresolved": 64,
+     "within_budget": 0,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 64,
+     "noise would add too much area": 0,
+     "fraction_within": null,
+     "worst_error": null,
+     "interval_95": null
+    }
+   }
+  },
+  {
+   "id": "C6",
+   "role": "may fail: noise correlated along scan lines, told only its total SD",
+   "surface_modes": 7,
+   "assumed_modes": 9,
+   "acquisition": "point",
+   "noise_sd_nm": 14.0,
+   "rms_nm": 240,
+   "added_component": null,
+   "inside_assumption": true,
+   "surfaces": 64,
+   "true_ratio": [
+    1.0870411693107225,
+    1.109218644039793
+   ],
+   "power_outside_assumed": 0.0,
+   "mesh_worst_gap": 3.33870214576093e-05,
+   "rungs": {
+    "as set": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.31
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 427,
+      "lowest_cycles_per_um": 0.7071067811865476,
+      "lowest_wave": [
+       -8,
+       8
+      ],
+      "sine_area_ratio": 1.4340078332505783
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0017581359331981794,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus half pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.31
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 50,
+      "lowest_cycles_per_um": 1.4142135623730951,
+      "lowest_wave": [
+       -16,
+       16
+      ],
+      "sine_area_ratio": 2.2331552379509043
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0010718312654636186,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus shifted": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.31
+      ],
+      [
+       1.0,
+       0.25
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 306,
+      "lowest_cycles_per_um": 0.7071067811865476,
+      "lowest_wave": [
+       -8,
+       8
+      ],
+      "sine_area_ratio": 1.4340078332505783
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.001290175164653684,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    },
+    "plus quarter pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.31
+      ],
+      [
+       0.25,
+       0.0
+      ]
+     ],
+     "verdict": "met",
+     "hidden": {
+      "separable": true,
+      "count": 0,
+      "lowest_cycles_per_um": null,
+      "lowest_wave": null,
+      "sine_area_ratio": null
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 64,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 1.0,
+     "worst_error": 0.0008400740337658474,
+     "interval_95": [
+      0.9433759393644894,
+      1.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "C7",
+   "role": "reversal: one ripple above the assumed limit that folds into it on the coarse grid",
+   "surface_modes": 4,
+   "assumed_modes": 6,
+   "acquisition": "point",
+   "noise_sd_nm": 1.7,
+   "rms_nm": 210,
+   "added_component": {
+    "formula": "h += sqrt(2)*ripple_rms*sin(2*pi*(kx*x+ky*y)/16 + theta), x,y in um, theta = uniform(0,2*pi) from default_rng([seed,1]); included in the true area; pass it through the acquisition kernel as the other modes.",
+    "kx": 13,
+    "ky": 3,
+    "ripple_rms_nm": 120
+   },
+   "inside_assumption": false,
+   "surfaces": 64,
+   "true_ratio": [
+    1.1899623765859912,
+    1.2017097393671934
+   ],
+   "power_outside_assumed": 0.2461538461538463,
+   "mesh_worst_gap": 0.0002605184657231696,
+   "rungs": {
+    "as set": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ]
+     ],
+     "verdict": "no accuracy claim",
+     "hidden": {
+      "separable": true,
+      "count": 1126,
+      "lowest_cycles_per_um": 0.5,
+      "lowest_wave": [
+       8,
+       0
+      ],
+      "sine_area_ratio": 1.1909783157632094
+     },
+     "simulations": 64,
+     "resolved": 64,
+     "unresolved": 0,
+     "within_budget": 0,
+     "false_resolutions": 64,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 0,
+     "noise would add too much area": 0,
+     "fraction_within": 0.0,
+     "worst_error": 0.12771473284547452,
+     "interval_95": [
+      0.0,
+      0.05662406063551054
+     ]
+    },
+    "plus half pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ],
+     "verdict": "no accuracy claim",
+     "hidden": {
+      "separable": true,
+      "count": 240,
+      "lowest_cycles_per_um": 1.0,
+      "lowest_wave": [
+       16,
+       0
+      ],
+      "sine_area_ratio": 1.6089925582764348
+     },
+     "simulations": 64,
+     "resolved": 0,
+     "unresolved": 64,
+     "within_budget": 0,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 64,
+     "noise would add too much area": 0,
+     "fraction_within": null,
+     "worst_error": null,
+     "interval_95": null
+    },
+    "plus shifted": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.25
+      ]
+     ],
+     "verdict": "no accuracy claim",
+     "hidden": {
+      "separable": true,
+      "count": 132,
+      "lowest_cycles_per_um": 0.7071067811865476,
+      "lowest_wave": [
+       -8,
+       8
+      ],
+      "sine_area_ratio": 1.3481074348009483
+     },
+     "simulations": 64,
+     "resolved": 0,
+     "unresolved": 64,
+     "within_budget": 0,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 64,
+     "noise would add too much area": 0,
+     "fraction_within": null,
+     "worst_error": null,
+     "interval_95": null
+    },
+    "plus quarter pitch": {
+     "scans": [
+      [
+       1.0,
+       0.0
+      ],
+      [
+       0.25,
+       0.0
+      ]
+     ],
+     "verdict": "no accuracy claim",
+     "hidden": {
+      "separable": true,
+      "count": 2,
+      "lowest_cycles_per_um": 2.0,
+      "lowest_wave": [
+       32,
+       0
+      ],
+      "sine_area_ratio": 2.6476272216569146
+     },
+     "simulations": 64,
+     "resolved": 0,
+     "unresolved": 64,
+     "within_budget": 0,
+     "false_resolutions": 0,
+     "aliases within the band": 0,
+     "samples contradict the bandwidth": 64,
+     "noise would add too much area": 0,
+     "fraction_within": null,
+     "worst_error": null,
+     "interval_95": null
+    }
+   }
+  }
+ ],
+ "pooled": {
+  "as set": {
+   "inside": {
+    "simulations": 320,
+    "resolved": 320,
+    "unresolved": 0,
+    "within_budget": 320,
+    "false_resolutions": 0,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 0,
+    "noise would add too much area": 0,
+    "fraction_within": 1.0,
+    "worst_error": 0.004129227465269558,
+    "interval_95": [
+     0.9881378409837756,
+     0.9999999999999998
+    ]
+   },
+   "outside": {
+    "simulations": 128,
+    "resolved": 64,
+    "unresolved": 64,
+    "within_budget": 0,
+    "false_resolutions": 64,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 64,
+    "noise would add too much area": 0,
+    "fraction_within": 0.0,
+    "worst_error": 0.12771473284547452,
+    "interval_95": [
+     0.0,
+     0.05662406063551054
+    ]
+   }
+  },
+  "plus half pitch": {
+   "inside": {
+    "simulations": 256,
+    "resolved": 256,
+    "unresolved": 0,
+    "within_budget": 256,
+    "false_resolutions": 0,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 0,
+    "noise would add too much area": 0,
+    "fraction_within": 1.0,
+    "worst_error": 0.0012950926852548506,
+    "interval_95": [
+     0.9852161433443503,
+     1.0
+    ]
+   },
+   "outside": {
+    "simulations": 64,
+    "resolved": 0,
+    "unresolved": 64,
+    "within_budget": 0,
+    "false_resolutions": 0,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 64,
+    "noise would add too much area": 0,
+    "fraction_within": null,
+    "worst_error": null,
+    "interval_95": null
+   }
+  },
+  "plus shifted": {
+   "inside": {
+    "simulations": 320,
+    "resolved": 320,
+    "unresolved": 0,
+    "within_budget": 320,
+    "false_resolutions": 0,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 0,
+    "noise would add too much area": 0,
+    "fraction_within": 1.0,
+    "worst_error": 0.003830330813012983,
+    "interval_95": [
+     0.9881378409837756,
+     0.9999999999999998
+    ]
+   },
+   "outside": {
+    "simulations": 128,
+    "resolved": 0,
+    "unresolved": 128,
+    "within_budget": 0,
+    "false_resolutions": 0,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 128,
+    "noise would add too much area": 0,
+    "fraction_within": null,
+    "worst_error": null,
+    "interval_95": null
+   }
+  },
+  "plus quarter pitch": {
+   "inside": {
+    "simulations": 320,
+    "resolved": 320,
+    "unresolved": 0,
+    "within_budget": 320,
+    "false_resolutions": 0,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 0,
+    "noise would add too much area": 0,
+    "fraction_within": 1.0,
+    "worst_error": 0.001641288491929016,
+    "interval_95": [
+     0.9881378409837756,
+     0.9999999999999998
+    ]
+   },
+   "outside": {
+    "simulations": 128,
+    "resolved": 0,
+    "unresolved": 128,
+    "within_budget": 0,
+    "false_resolutions": 0,
+    "aliases within the band": 0,
+    "samples contradict the bandwidth": 128,
+    "noise would add too much area": 0,
+    "fraction_within": null,
+    "worst_error": null,
+    "interval_95": null
+   }
+  }
+ }
+}

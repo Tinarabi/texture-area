@@ -1,0 +1,16 @@
+# Values behind the figures
+
+Each table has a header. A condition and a seed identify a simulated surface. The same seeds recur across conditions. A rung names the original scans or the original scans plus one additional grid. A repeated scan keeps its noise draw. Ratios divide geometric area by the flat footprint. Signed errors in percent divide the estimate by the reference, subtract one and multiply by a hundred.
+
+- [03-pair.csv](03-pair.csv) gives horizontal position in µm and both heights in nm, made for this report with [the wave function](../../alias.py). A sampling flag of one marks the original grid. The other positions trace the curves.
+- [06-errors.csv](06-errors.csv) gives one row per [original fit](../../blind/rows.csv). Status distinguishes resolved from refused. The vertical row coordinate separates overlapping marks and has no physical meaning.
+- [07-intervals.csv](07-intervals.csv) gives counts within the error budget and counts resolved. The observed percentage and lower and upper 95% score limits come from [condition summaries](../../blind/results.json) for the original scans inside the assumed band.
+- [08-residual.csv](08-residual.csv) pairs the residual and its refusal limit in nm with the area error. C5 entries are withheld estimates. Both conditions come from the [fit table](../../blind/rows.csv). The [rule](../../alias.py) supplies the limit using the stated noise.
+- [09-fold.csv](09-fold.csv) gives the added ripple of C7 along one side of the patch, for a starting angle of zero, and the wave of the allowed band that has the same readings. Position in µm, heights in nm. It follows from the [settings](../../blind-settings.json) alone.
+- [11-scans.csv](11-scans.csv) follows each C7 surface through the four [scan sets](../../blind/rows.csv). The column coordinate spreads the marks. Residual and limit are in nm.
+- [12-hidden.csv](12-hidden.csv) copies the [C1 search](../../figures/hidden.csv). Each pair of signed horizontal and vertical cycle counts per footprint represents a wave that can hide at some phase. Opposite directions count once.
+- [14-wider.csv](14-wider.csv) gives the largest area error of C7 for the planned limit and of C5 and C7 for the limits chosen afterwards, from the [counts](../../blind/results.json) and the [exploratory run](../../blind/followup.json). An empty error means that all surfaces were refused.
+- [15-mesh.csv](15-mesh.csv) compares both choices of triangle diagonal with the gradient area from [the complete surfaces](../../blind/surfaces.csv). True and mesh ratios are dimensionless.
+- [16-start.csv](16-start.csv) selects the short sine with point samples from the [earlier sweep](../../phase/sweep.csv). Wavelength is in µm and pitch in nm. Samples per period give the horizontal scale. True denotes continuous area ratio. Least and most span all starts. Low and high bound the central 95%. Mean weights each start equally. The last columns give the range of sampled root mean square height in nm.
+
+Article figures named a03, a06, a08, a09 and a12 are drawn from the table with the same number, and a04 from the drawing with that number. The drawings illustrate ideas and contain no data. See [the source index](../README.md) for editable copies.

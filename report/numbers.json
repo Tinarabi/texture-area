@@ -1,0 +1,933 @@
+{
+  "numbers": {
+    "primary fits": {
+      "value": 448,
+      "text": "448",
+      "meaning": "primary fits",
+      "file": "blind/rows.csv"
+    },
+    "within tolerance among resolved in band": {
+      "value": [
+        320,
+        320
+      ],
+      "text": "320 of 320",
+      "meaning": "within tolerance among resolved in band",
+      "file": "blind/rows.csv"
+    },
+    "largest absolute relative error in band": {
+      "value": 0.004129227465269558,
+      "text": "0.41%",
+      "meaning": "largest absolute relative error in band",
+      "file": "blind/rows.csv"
+    },
+    "C1 resolved": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C1 resolved",
+      "file": "blind/results.json"
+    },
+    "C1 unresolved": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 unresolved",
+      "file": "blind/results.json"
+    },
+    "C1 within_budget": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C1 within_budget",
+      "file": "blind/results.json"
+    },
+    "C1 false_resolutions": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 false_resolutions",
+      "file": "blind/results.json"
+    },
+    "C1 maximum absolute relative error": {
+      "value": 0.00015489763585541105,
+      "text": "0.02%",
+      "meaning": "C1 maximum absolute relative error",
+      "file": "blind/results.json"
+    },
+    "C1 score interval": {
+      "value": [
+        0.9433759393644894,
+        1.0
+      ],
+      "text": "94.34% to 100.00%",
+      "meaning": "C1 score interval",
+      "file": "blind/results.json"
+    },
+    "C1 hidden wave count as set": {
+      "value": 1126,
+      "text": "1126",
+      "meaning": "C1 hidden wave count as set",
+      "file": "blind/results.json"
+    },
+    "C1 refusals as set": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 refusals as set",
+      "file": "blind/results.json"
+    },
+    "C1 hidden wave count plus half pitch": {
+      "value": 240,
+      "text": "240",
+      "meaning": "C1 hidden wave count plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C1 refusals plus half pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 refusals plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C1 hidden wave count plus shifted": {
+      "value": 132,
+      "text": "132",
+      "meaning": "C1 hidden wave count plus shifted",
+      "file": "blind/results.json"
+    },
+    "C1 refusals plus shifted": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 refusals plus shifted",
+      "file": "blind/results.json"
+    },
+    "C1 hidden wave count plus quarter pitch": {
+      "value": 2,
+      "text": "2",
+      "meaning": "C1 hidden wave count plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C1 refusals plus quarter pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C1 refusals plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C2 resolved": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C2 resolved",
+      "file": "blind/results.json"
+    },
+    "C2 unresolved": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 unresolved",
+      "file": "blind/results.json"
+    },
+    "C2 within_budget": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C2 within_budget",
+      "file": "blind/results.json"
+    },
+    "C2 false_resolutions": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 false_resolutions",
+      "file": "blind/results.json"
+    },
+    "C2 maximum absolute relative error": {
+      "value": 0.000709191671641296,
+      "text": "0.07%",
+      "meaning": "C2 maximum absolute relative error",
+      "file": "blind/results.json"
+    },
+    "C2 score interval": {
+      "value": [
+        0.9433759393644894,
+        1.0
+      ],
+      "text": "94.34% to 100.00%",
+      "meaning": "C2 score interval",
+      "file": "blind/results.json"
+    },
+    "C2 hidden wave count as set": {
+      "value": 428,
+      "text": "428",
+      "meaning": "C2 hidden wave count as set",
+      "file": "blind/results.json"
+    },
+    "C2 refusals as set": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 refusals as set",
+      "file": "blind/results.json"
+    },
+    "C2 hidden wave count plus half pitch": {
+      "value": 122,
+      "text": "122",
+      "meaning": "C2 hidden wave count plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C2 refusals plus half pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 refusals plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C2 hidden wave count plus shifted": {
+      "value": 428,
+      "text": "428",
+      "meaning": "C2 hidden wave count plus shifted",
+      "file": "blind/results.json"
+    },
+    "C2 refusals plus shifted": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 refusals plus shifted",
+      "file": "blind/results.json"
+    },
+    "C2 hidden wave count plus quarter pitch": {
+      "value": 2,
+      "text": "2",
+      "meaning": "C2 hidden wave count plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C2 refusals plus quarter pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C2 refusals plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C3 resolved": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C3 resolved",
+      "file": "blind/results.json"
+    },
+    "C3 unresolved": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 unresolved",
+      "file": "blind/results.json"
+    },
+    "C3 within_budget": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C3 within_budget",
+      "file": "blind/results.json"
+    },
+    "C3 false_resolutions": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 false_resolutions",
+      "file": "blind/results.json"
+    },
+    "C3 maximum absolute relative error": {
+      "value": 0.0025483203184495373,
+      "text": "0.25%",
+      "meaning": "C3 maximum absolute relative error",
+      "file": "blind/results.json"
+    },
+    "C3 score interval": {
+      "value": [
+        0.9433759393644894,
+        1.0
+      ],
+      "text": "94.34% to 100.00%",
+      "meaning": "C3 score interval",
+      "file": "blind/results.json"
+    },
+    "C3 hidden wave count as set": {
+      "value": 10,
+      "text": "10",
+      "meaning": "C3 hidden wave count as set",
+      "file": "blind/results.json"
+    },
+    "C3 refusals as set": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 refusals as set",
+      "file": "blind/results.json"
+    },
+    "C3 hidden wave count plus half pitch": {
+      "value": 2,
+      "text": "2",
+      "meaning": "C3 hidden wave count plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C3 refusals plus half pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 refusals plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C3 hidden wave count plus shifted": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 hidden wave count plus shifted",
+      "file": "blind/results.json"
+    },
+    "C3 refusals plus shifted": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 refusals plus shifted",
+      "file": "blind/results.json"
+    },
+    "C3 hidden wave count plus quarter pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 hidden wave count plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C3 refusals plus quarter pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C3 refusals plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C4 resolved": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C4 resolved",
+      "file": "blind/results.json"
+    },
+    "C4 unresolved": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 unresolved",
+      "file": "blind/results.json"
+    },
+    "C4 within_budget": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C4 within_budget",
+      "file": "blind/results.json"
+    },
+    "C4 false_resolutions": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 false_resolutions",
+      "file": "blind/results.json"
+    },
+    "C4 maximum absolute relative error": {
+      "value": 0.004129227465269558,
+      "text": "0.41%",
+      "meaning": "C4 maximum absolute relative error",
+      "file": "blind/results.json"
+    },
+    "C4 score interval": {
+      "value": [
+        0.9433759393644894,
+        1.0
+      ],
+      "text": "94.34% to 100.00%",
+      "meaning": "C4 score interval",
+      "file": "blind/results.json"
+    },
+    "C4 hidden wave count as set": {
+      "value": 234,
+      "text": "234",
+      "meaning": "C4 hidden wave count as set",
+      "file": "blind/results.json"
+    },
+    "C4 refusals as set": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 refusals as set",
+      "file": "blind/results.json"
+    },
+    "C4 hidden wave count plus shifted": {
+      "value": 234,
+      "text": "234",
+      "meaning": "C4 hidden wave count plus shifted",
+      "file": "blind/results.json"
+    },
+    "C4 refusals plus shifted": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 refusals plus shifted",
+      "file": "blind/results.json"
+    },
+    "C4 hidden wave count plus quarter pitch": {
+      "value": 2,
+      "text": "2",
+      "meaning": "C4 hidden wave count plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C4 refusals plus quarter pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C4 refusals plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C5 resolved": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C5 resolved",
+      "file": "blind/results.json"
+    },
+    "C5 unresolved": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C5 unresolved",
+      "file": "blind/results.json"
+    },
+    "C5 within_budget": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C5 within_budget",
+      "file": "blind/results.json"
+    },
+    "C5 false_resolutions": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C5 false_resolutions",
+      "file": "blind/results.json"
+    },
+    "C5 hidden wave count as set": {
+      "value": 446,
+      "text": "446",
+      "meaning": "C5 hidden wave count as set",
+      "file": "blind/results.json"
+    },
+    "C5 refusals as set": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C5 refusals as set",
+      "file": "blind/results.json"
+    },
+    "C5 hidden wave count plus shifted": {
+      "value": 56,
+      "text": "56",
+      "meaning": "C5 hidden wave count plus shifted",
+      "file": "blind/results.json"
+    },
+    "C5 refusals plus shifted": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C5 refusals plus shifted",
+      "file": "blind/results.json"
+    },
+    "C5 hidden wave count plus quarter pitch": {
+      "value": 2,
+      "text": "2",
+      "meaning": "C5 hidden wave count plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C5 refusals plus quarter pitch": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C5 refusals plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C5 residual range in nm": {
+      "value": [
+        7.437733396203623,
+        20.007472866690556
+      ],
+      "text": "7 to 20 nm",
+      "meaning": "C5 residual range in nm",
+      "file": "blind/rows.csv"
+    },
+    "C5 refusal threshold in nm": {
+      "value": 6.25,
+      "text": "6.25 nm",
+      "meaning": "C5 refusal threshold in nm",
+      "file": "blind/results.json"
+    },
+    "C5 shortfall range in percent": {
+      "value": [
+        0.026396334066269844,
+        0.2526809867098523
+      ],
+      "text": "0.0% to 0.3%",
+      "meaning": "C5 shortfall range in percent",
+      "file": "blind/rows.csv"
+    },
+    "C5 largest shortfall in percent": {
+      "value": 0.2526809867098523,
+      "text": "0.253%",
+      "meaning": "C5 largest shortfall in percent",
+      "file": "blind/rows.csv"
+    },
+    "C6 resolved": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C6 resolved",
+      "file": "blind/results.json"
+    },
+    "C6 unresolved": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 unresolved",
+      "file": "blind/results.json"
+    },
+    "C6 within_budget": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C6 within_budget",
+      "file": "blind/results.json"
+    },
+    "C6 false_resolutions": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 false_resolutions",
+      "file": "blind/results.json"
+    },
+    "C6 maximum absolute relative error": {
+      "value": 0.0017581359331981794,
+      "text": "0.18%",
+      "meaning": "C6 maximum absolute relative error",
+      "file": "blind/results.json"
+    },
+    "C6 score interval": {
+      "value": [
+        0.9433759393644894,
+        1.0
+      ],
+      "text": "94.34% to 100.00%",
+      "meaning": "C6 score interval",
+      "file": "blind/results.json"
+    },
+    "C6 hidden wave count as set": {
+      "value": 427,
+      "text": "427",
+      "meaning": "C6 hidden wave count as set",
+      "file": "blind/results.json"
+    },
+    "C6 refusals as set": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 refusals as set",
+      "file": "blind/results.json"
+    },
+    "C6 hidden wave count plus half pitch": {
+      "value": 50,
+      "text": "50",
+      "meaning": "C6 hidden wave count plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C6 refusals plus half pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 refusals plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C6 hidden wave count plus shifted": {
+      "value": 306,
+      "text": "306",
+      "meaning": "C6 hidden wave count plus shifted",
+      "file": "blind/results.json"
+    },
+    "C6 refusals plus shifted": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 refusals plus shifted",
+      "file": "blind/results.json"
+    },
+    "C6 hidden wave count plus quarter pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 hidden wave count plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C6 refusals plus quarter pitch": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C6 refusals plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C7 resolved": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C7 resolved",
+      "file": "blind/results.json"
+    },
+    "C7 unresolved": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 unresolved",
+      "file": "blind/results.json"
+    },
+    "C7 within_budget": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 within_budget",
+      "file": "blind/results.json"
+    },
+    "C7 false_resolutions": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C7 false_resolutions",
+      "file": "blind/results.json"
+    },
+    "C7 maximum absolute relative error": {
+      "value": 0.12771473284547452,
+      "text": "12.8%",
+      "meaning": "C7 maximum absolute relative error",
+      "file": "blind/results.json"
+    },
+    "C7 score interval": {
+      "value": [
+        0.0,
+        0.05662406063551054
+      ],
+      "text": "0.00% to 5.66%",
+      "meaning": "C7 score interval",
+      "file": "blind/results.json"
+    },
+    "C7 hidden wave count as set": {
+      "value": 1126,
+      "text": "1126",
+      "meaning": "C7 hidden wave count as set",
+      "file": "blind/results.json"
+    },
+    "C7 refusals as set": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 refusals as set",
+      "file": "blind/results.json"
+    },
+    "C7 hidden wave count plus half pitch": {
+      "value": 240,
+      "text": "240",
+      "meaning": "C7 hidden wave count plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C7 refusals plus half pitch": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C7 refusals plus half pitch",
+      "file": "blind/results.json"
+    },
+    "C7 hidden wave count plus shifted": {
+      "value": 132,
+      "text": "132",
+      "meaning": "C7 hidden wave count plus shifted",
+      "file": "blind/results.json"
+    },
+    "C7 refusals plus shifted": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C7 refusals plus shifted",
+      "file": "blind/results.json"
+    },
+    "C7 hidden wave count plus quarter pitch": {
+      "value": 2,
+      "text": "2",
+      "meaning": "C7 hidden wave count plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C7 refusals plus quarter pitch": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C7 refusals plus quarter pitch",
+      "file": "blind/results.json"
+    },
+    "C7 residual range in nm": {
+      "value": [
+        1.38173562854807,
+        1.8355021861075276
+      ],
+      "text": "1.4 to 1.8 nm",
+      "meaning": "C7 residual range in nm",
+      "file": "blind/rows.csv"
+    },
+    "C7 refusal threshold in nm": {
+      "value": 3.55,
+      "text": "3.55 nm",
+      "meaning": "C7 refusal threshold in nm",
+      "file": "blind/results.json"
+    },
+    "C7 shortfall range in percent": {
+      "value": [
+        12.333281799516914,
+        12.771473284547453
+      ],
+      "text": "12.3% to 12.8%",
+      "meaning": "C7 shortfall range in percent",
+      "file": "blind/rows.csv"
+    },
+    "C7 largest shortfall in percent": {
+      "value": 12.771473284547453,
+      "text": "12.771%",
+      "meaning": "C7 largest shortfall in percent",
+      "file": "blind/rows.csv"
+    },
+    "C5 excess area in percent": {
+      "value": [
+        0.6875047749431484,
+        2.161254870951179
+      ],
+      "text": "0.7 to 2.2%",
+      "meaning": "C5 excess area in percent",
+      "file": "blind/results.json"
+    },
+    "C5 largest share of power beyond limit": {
+      "value": 0.004861576718984729,
+      "text": "0.49%",
+      "meaning": "C5 largest share of power beyond limit",
+      "file": "blind/results.json"
+    },
+    "noise refusals across all fits": {
+      "value": 0,
+      "text": "0",
+      "meaning": "noise refusals across all fits",
+      "file": "blind/rows.csv"
+    },
+    "maximum absolute relative error of triangles": {
+      "value": 0.0002605184657231696,
+      "text": "0.026%",
+      "meaning": "maximum absolute relative error of triangles",
+      "file": "blind/surfaces.csv"
+    },
+    "area ratio at 0.125 cycles per micrometre": {
+      "value": 1.0190064749529562,
+      "text": "1.019",
+      "meaning": "area ratio at 0.125 cycles per micrometre",
+      "file": "blind/results.json"
+    },
+    "area ratio at 1.125 cycles per micrometre": {
+      "value": 1.944135594900247,
+      "text": "1.944",
+      "meaning": "area ratio at 1.125 cycles per micrometre",
+      "file": "blind/results.json"
+    },
+    "partner for pitch 1.0 in micrometres": {
+      "value": [
+        1.125,
+        1.944135594900247
+      ],
+      "text": "1.125 cycles/µm, area 1.944",
+      "meaning": "partner for pitch 1.0 in micrometres",
+      "file": "blind/results.json"
+    },
+    "partner for pitch 0.5 in micrometres": {
+      "value": [
+        2.125,
+        3.2362292240329946
+      ],
+      "text": "2.125 cycles/µm, area 3.236",
+      "meaning": "partner for pitch 0.5 in micrometres",
+      "file": "blind/results.json"
+    },
+    "partner for pitch 0.25 in micrometres": {
+      "value": [
+        4.125,
+        5.975958140759783
+      ],
+      "text": "4.125 cycles/µm, area 5.976",
+      "meaning": "partner for pitch 0.25 in micrometres",
+      "file": "blind/results.json"
+    },
+    "partner for pitch 0.125 in micrometres": {
+      "value": [
+        8.125,
+        11.574749178698216
+      ],
+      "text": "8.125 cycles/µm, area 11.575",
+      "meaning": "partner for pitch 0.125 in micrometres",
+      "file": "blind/results.json"
+    },
+    "quarter pitch shift largest difference in nm": {
+      "value": 496.9256037740305,
+      "text": "497 nm",
+      "meaning": "quarter pitch shift largest difference in nm",
+      "file": "blind/results.json"
+    },
+    "pixel gain for slow and fast waves": {
+      "value": [
+        0.9744953584044327,
+        -0.10827726204493694
+      ],
+      "text": "0.974 and −0.108",
+      "meaning": "pixel gain for slow and fast waves",
+      "file": "blind/results.json"
+    },
+    "folded horizontal cycles": {
+      "value": -3,
+      "text": "-3",
+      "meaning": "folded horizontal cycles",
+      "file": "blind/results.json"
+    },
+    "C5 exploratory as set limit in cycles": {
+      "value": 15,
+      "text": "15",
+      "meaning": "C5 exploratory as set limit in cycles",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory as set within tolerance": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C5 exploratory as set within tolerance",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory as set worst relative error": {
+      "value": 0.00013570543071073082,
+      "text": "0.014%",
+      "meaning": "C5 exploratory as set worst relative error",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory plus shifted limit in cycles": {
+      "value": 15,
+      "text": "15",
+      "meaning": "C5 exploratory plus shifted limit in cycles",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory plus shifted within tolerance": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C5 exploratory plus shifted within tolerance",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory plus shifted worst relative error": {
+      "value": 0.00012030491289127809,
+      "text": "0.012%",
+      "meaning": "C5 exploratory plus shifted worst relative error",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory plus quarter pitch limit in cycles": {
+      "value": 15,
+      "text": "15",
+      "meaning": "C5 exploratory plus quarter pitch limit in cycles",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory plus quarter pitch within tolerance": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C5 exploratory plus quarter pitch within tolerance",
+      "file": "blind/followup.json"
+    },
+    "C5 exploratory plus quarter pitch worst relative error": {
+      "value": 5.644955618810954e-05,
+      "text": "0.006%",
+      "meaning": "C5 exploratory plus quarter pitch worst relative error",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory as set limit in cycles": {
+      "value": 14,
+      "text": "14",
+      "meaning": "C7 exploratory as set limit in cycles",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory as set within tolerance": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 exploratory as set within tolerance",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus half pitch limit in cycles": {
+      "value": 14,
+      "text": "14",
+      "meaning": "C7 exploratory plus half pitch limit in cycles",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus half pitch within tolerance": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C7 exploratory plus half pitch within tolerance",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus half pitch worst relative error": {
+      "value": 0.00029282147964049265,
+      "text": "0.029%",
+      "meaning": "C7 exploratory plus half pitch worst relative error",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus shifted limit in cycles": {
+      "value": 14,
+      "text": "14",
+      "meaning": "C7 exploratory plus shifted limit in cycles",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus shifted within tolerance": {
+      "value": 0,
+      "text": "0",
+      "meaning": "C7 exploratory plus shifted within tolerance",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus quarter pitch limit in cycles": {
+      "value": 14,
+      "text": "14",
+      "meaning": "C7 exploratory plus quarter pitch limit in cycles",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus quarter pitch within tolerance": {
+      "value": 64,
+      "text": "64",
+      "meaning": "C7 exploratory plus quarter pitch within tolerance",
+      "file": "blind/followup.json"
+    },
+    "C7 exploratory plus quarter pitch worst relative error": {
+      "value": 0.00012162025050421743,
+      "text": "0.012%",
+      "meaning": "C7 exploratory plus quarter pitch worst relative error",
+      "file": "blind/followup.json"
+    },
+    "two samples per period true": {
+      "value": 1.2595649092404169,
+      "text": "1.260",
+      "meaning": "two samples per period true",
+      "file": "phase/sweep.csv"
+    },
+    "two samples per period least": {
+      "value": 1.0,
+      "text": "1.000",
+      "meaning": "two samples per period least",
+      "file": "phase/sweep.csv"
+    },
+    "two samples per period most": {
+      "value": 1.224744871391589,
+      "text": "1.225",
+      "meaning": "two samples per period most",
+      "file": "phase/sweep.csv"
+    }
+  },
+  "settings": [
+    0,
+    0.125,
+    0.13,
+    0.25,
+    0.31,
+    0.375,
+    0.5,
+    1,
+    1.125,
+    1.5,
+    1.7,
+    2,
+    2.5,
+    3,
+    3.5,
+    4,
+    5,
+    6,
+    7,
+    7.5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    23,
+    32,
+    37,
+    40,
+    64,
+    95,
+    100,
+    120,
+    190,
+    210,
+    230,
+    240,
+    250,
+    260,
+    270,
+    290,
+    512,
+    720
+  ]
+}

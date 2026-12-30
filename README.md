@@ -1,10 +1,18 @@
-# texture-area
+**Surface metrology** · [Article](article.md) · [PDF](report/article.pdf) · [Figure data](report/data/) · [Download ZIP](https://github.com/Tinarabi/texture-area/archive/refs/heads/main.zip)
 
-**A fit agrees with a scan as well as the noise allows. Is the area right?** A blinded simulation study of rough surfaces.
+# The surface area between scan points
+
+A scan measures heights at discrete points. Two surfaces can agree at every one of those points and still have different areas.
 
 ![Error of the area for seven kinds of surface. Six lie near zero, the seventh is about twelve and a half per cent too small and was accepted](report/figures/a06-errors.svg)
 
-A scan gives heights at points. The area depends on the slopes between them.
+> **Try it yourself** · Extract the [ZIP](https://github.com/Tinarabi/texture-area/archive/refs/heads/main.zip) and open `report/experiment.html` in a browser. Compare the heights at the sample points, then look between them. Which slopes disappear from the scan?
+
+[Check the results](#check-the-results) · [Full report](report/report.pdf)
+
+## What the experiment shows
+
+Surface area depends on the slopes between samples.
 
 - On 64 simulated surfaces with a ripple finer than the fit allowed, the fit accepted every scan. **Every area was 12.3% to 12.8% too small.**
 - A second scan, finer or shifted, made the same rule refuse all 64. It gave no corrected areas.
@@ -30,19 +38,47 @@ A fast wave can make one extra turn between two points and arrive at the same he
 
 The hidden ripple has 13 cycles where the scan has 16 points. At those points it looks like 3 cycles running the other way. The fit accepts the gentle wave, the mismatch stays below the limit, and the steep slopes are lost.
 
-## Run it
+## Check the results
 
-Python with the packages in [requirements.txt](requirements.txt).
+Use Python 3.13 from the repository root. Install Node.js 24 for the browser calculation tests. Create a separate environment for the [pinned packages](requirements.txt). The interactive experiment runs without Python.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+export OPENBLAS_NUM_THREADS=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+<details>
+<summary>Windows Command Prompt</summary>
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+set OPENBLAS_NUM_THREADS=1
+set PYTHONUTF8=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+</details>
+
+On Windows with Python 3.13, the reported values matched the saved results. **81 of 81 tests passed.**
+
+## Reproduce the analysis
+
+Run these commands in a fresh copy to keep the saved outputs intact.
 
 ```sh
-python3 -m unittest -q              # all tests, about a minute
-python3 report/quoted.py --check    # every quoted number
-python3 report/figures.py           # all charts
+python report/figures.py           # all charts
 ```
 
 `python3 blind.py` repeats the whole test, `verify.py` the second program and `followup.py` the exploratory limits. They write results, so use a copy.
 
-## What is where
+## Repository guide
 
 | Path | Content |
 |---|---|

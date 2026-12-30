@@ -221,7 +221,7 @@ class Demo(unittest.TestCase):
                  for r in ('named', 'copy') for k in ('point', 'pixel')]
         code += (f'console.log(JSON.stringify({json.dumps(cases)}.map(c=>{{const s=compute(...c);'
                  'return[s.difference_um,s.difference_by_scan_um,s.area,s.fast]})))')
-        got = json.loads(subprocess.run(['node', '-e', code], capture_output=True, text=True, check=True).stdout)
+        got = json.loads(subprocess.run(['node', '-'], input=code, capture_output=True, text=True, check=True).stdout)
         for (p, s, t, rival, kind), (diff, each, area, fast) in zip(cases, got):
             slow, f = a.PAIR[0], a.PAIR[1] if rival == 'named' else a.PAIR[0]+1/p
             amp, phase = a.A, a.PHASE
